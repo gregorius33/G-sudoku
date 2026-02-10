@@ -1,0 +1,1418 @@
+2026-02-03 10:29:46,952 | 106 <module> | INFO - ---------- <<< G-sudoku_v1.52.py logging Start >>> ----------
+2026-02-03 10:29:46,955 | 107 <module> | INFO - No of arguments=1
+2026-02-03 10:29:46,956 | 109 <module> | INFO - argument[0]=C:\Users\이해구\Documents\5.Develop\Python\@G-series\G-sudoku\G-sudoku_v1.52.py
+2026-02-03 10:29:46,956 | 111 <module> | DEBUG - file_full_name=C:\Users\이해구\Documents\5.Develop\Python\@G-series\G-sudoku\G-sudoku_v1.52.py
+2026-02-03 10:29:46,956 | 112 <module> | DEBUG - file_dir=C:\Users\이해구\Documents\5.Develop\Python\@G-series\G-sudoku
+2026-02-03 10:29:46,956 | 113 <module> | DEBUG - file_name=G-sudoku_v1.52.py
+2026-02-03 10:29:46,956 | 114 <module> | DEBUG - VERSION_INFO=1.52
+2026-02-03 10:29:47,510 | 172 solve_sudoku | DEBUG - OK [0,0]=8
+2026-02-03 10:29:47,510 | 172 solve_sudoku | DEBUG - OK [0,1]=7
+2026-02-03 10:29:47,511 | 172 solve_sudoku | DEBUG - OK [0,2]=6
+2026-02-03 10:29:47,511 | 185 is_valid | DEBUG - NG num(7) dup in row(0)
+2026-02-03 10:29:47,511 | 172 solve_sudoku | DEBUG - OK [0,3]=2
+2026-02-03 10:29:47,511 | 172 solve_sudoku | DEBUG - OK [0,4]=3
+2026-02-03 10:29:47,511 | 185 is_valid | DEBUG - NG num(2) dup in row(0)
+2026-02-03 10:29:47,511 | 172 solve_sudoku | DEBUG - OK [0,5]=4
+2026-02-03 10:29:47,511 | 172 solve_sudoku | DEBUG - OK [0,6]=5
+2026-02-03 10:29:47,511 | 185 is_valid | DEBUG - NG num(6) dup in row(0)
+2026-02-03 10:29:47,511 | 185 is_valid | DEBUG - NG num(8) dup in row(0)
+2026-02-03 10:29:47,511 | 185 is_valid | DEBUG - NG num(5) dup in row(0)
+2026-02-03 10:29:47,511 | 185 is_valid | DEBUG - NG num(2) dup in row(0)
+2026-02-03 10:29:47,511 | 172 solve_sudoku | DEBUG - OK [0,7]=1
+2026-02-03 10:29:47,512 | 172 solve_sudoku | DEBUG - OK [0,8]=9
+2026-02-03 10:29:47,512 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[0,0]
+2026-02-03 10:29:47,512 | 199 is_valid | DEBUG - NG num(6) dup in box[0,2]
+2026-02-03 10:29:47,512 | 172 solve_sudoku | DEBUG - OK [1,0]=9
+2026-02-03 10:29:47,512 | 172 solve_sudoku | DEBUG - OK [1,1]=2
+2026-02-03 10:29:47,512 | 199 is_valid | DEBUG - NG num(7) dup in box[0,1]
+2026-02-03 10:29:47,512 | 172 solve_sudoku | DEBUG - OK [1,2]=5
+2026-02-03 10:29:47,512 | 172 solve_sudoku | DEBUG - OK [1,3]=8
+2026-02-03 10:29:47,512 | 172 solve_sudoku | DEBUG - OK [1,4]=1
+2026-02-03 10:29:47,512 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 10:29:47,512 | 199 is_valid | DEBUG - NG num(3) dup in box[0,4]
+2026-02-03 10:29:47,512 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 10:29:47,512 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 10:29:47,512 | 172 solve_sudoku | DEBUG - OK [1,5]=6
+2026-02-03 10:29:47,513 | 172 solve_sudoku | DEBUG - OK [1,6]=3
+2026-02-03 10:29:47,513 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 10:29:47,513 | 172 solve_sudoku | DEBUG - OK [1,7]=4
+2026-02-03 10:29:47,513 | 172 solve_sudoku | DEBUG - OK [1,8]=7
+2026-02-03 10:29:47,513 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[0,0]
+2026-02-03 10:29:47,513 | 199 is_valid | DEBUG - NG num(6) dup in box[0,2]
+2026-02-03 10:29:47,513 | 172 solve_sudoku | DEBUG - OK [2,0]=4
+2026-02-03 10:29:47,513 | 185 is_valid | DEBUG - NG num(4) dup in row(2)
+2026-02-03 10:29:47,513 | 199 is_valid | DEBUG - NG num(8) dup in box[0,0]
+2026-02-03 10:29:47,513 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[1,1]
+2026-02-03 10:29:47,513 | 199 is_valid | DEBUG - NG num(9) dup in box[1,0]
+2026-02-03 10:29:47,513 | 199 is_valid | DEBUG - NG num(6) dup in box[0,2]
+2026-02-03 10:29:47,514 | 199 is_valid | DEBUG - NG num(5) dup in box[1,2]
+2026-02-03 10:29:47,514 | 172 solve_sudoku | DEBUG - OK [2,1]=1
+2026-02-03 10:29:47,514 | 199 is_valid | DEBUG - NG num(8) dup in box[0,0]
+2026-02-03 10:29:47,514 | 199 is_valid | DEBUG - NG num(2) dup in box[1,1]
+2026-02-03 10:29:47,514 | 185 is_valid | DEBUG - NG num(1) dup in row(2)
+2026-02-03 10:29:47,514 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[1,2]
+2026-02-03 10:29:47,514 | 172 solve_sudoku | DEBUG - OK [2,2]=3
+2026-02-03 10:29:47,514 | 185 is_valid | DEBUG - NG num(1) dup in row(2)
+2026-02-03 10:29:47,514 | 185 is_valid | DEBUG - NG num(4) dup in row(2)
+2026-02-03 10:29:47,514 | 172 solve_sudoku | DEBUG - OK [2,3]=5
+2026-02-03 10:29:47,514 | 199 is_valid | DEBUG - NG num(2) dup in box[0,3]
+2026-02-03 10:29:47,514 | 172 solve_sudoku | DEBUG - OK [2,4]=9
+2026-02-03 10:29:47,515 | 199 is_valid | DEBUG - NG num(8) dup in box[1,3]
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(5) dup in row(2)
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(4) dup in row(2)
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(3) dup in row(2)
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(1) dup in row(2)
+2026-02-03 10:29:47,515 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[1,5]
+2026-02-03 10:29:47,515 | 172 solve_sudoku | DEBUG - OK [2,5]=7
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(3) dup in row(2)
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(9) dup in row(2)
+2026-02-03 10:29:47,515 | 172 solve_sudoku | DEBUG - OK [2,6]=8
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(7) dup in row(2)
+2026-02-03 10:29:47,515 | 185 is_valid | DEBUG - NG num(4) dup in row(2)
+2026-02-03 10:29:47,515 | 172 solve_sudoku | DEBUG - OK [2,7]=6
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(3) dup in row(2)
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(4) dup in row(2)
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(8) dup in row(2)
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(7) dup in row(2)
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(9) dup in row(2)
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(5) dup in row(2)
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(6) dup in row(2)
+2026-02-03 10:29:47,516 | 172 solve_sudoku | DEBUG - OK [2,8]=2
+2026-02-03 10:29:47,516 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[2,0]
+2026-02-03 10:29:47,516 | 172 solve_sudoku | DEBUG - OK [3,0]=6
+2026-02-03 10:29:47,516 | 172 solve_sudoku | DEBUG - OK [3,1]=9
+2026-02-03 10:29:47,516 | 185 is_valid | DEBUG - NG num(9) dup in row(3)
+2026-02-03 10:29:47,516 | 172 solve_sudoku | DEBUG - OK [3,2]=7
+2026-02-03 10:29:47,517 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[0,3]
+2026-02-03 10:29:47,517 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[1,3]
+2026-02-03 10:29:47,517 | 185 is_valid | DEBUG - NG num(7) dup in row(3)
+2026-02-03 10:29:47,517 | 172 solve_sudoku | DEBUG - OK [3,3]=4
+2026-02-03 10:29:47,517 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[1,4]
+2026-02-03 10:29:47,517 | 185 is_valid | DEBUG - NG num(4) dup in row(3)
+2026-02-03 10:29:47,517 | 185 is_valid | DEBUG - NG num(6) dup in row(3)
+2026-02-03 10:29:47,517 | 172 solve_sudoku | DEBUG - OK [3,4]=8
+2026-02-03 10:29:47,517 | 172 solve_sudoku | DEBUG - OK [3,5]=5
+2026-02-03 10:29:47,517 | 185 is_valid | DEBUG - NG num(9) dup in row(3)
+2026-02-03 10:29:47,517 | 185 is_valid | DEBUG - NG num(8) dup in row(3)
+2026-02-03 10:29:47,517 | 172 solve_sudoku | DEBUG - OK [3,6]=1
+2026-02-03 10:29:47,518 | 172 solve_sudoku | DEBUG - OK [3,7]=2
+2026-02-03 10:29:47,518 | 185 is_valid | DEBUG - NG num(4) dup in row(3)
+2026-02-03 10:29:47,518 | 185 is_valid | DEBUG - NG num(2) dup in row(3)
+2026-02-03 10:29:47,518 | 185 is_valid | DEBUG - NG num(7) dup in row(3)
+2026-02-03 10:29:47,518 | 172 solve_sudoku | DEBUG - OK [3,8]=3
+2026-02-03 10:29:47,518 | 199 is_valid | DEBUG - NG num(7) dup in box[3,2]
+2026-02-03 10:29:47,518 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[0,0]
+2026-02-03 10:29:47,518 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[3,0]
+2026-02-03 10:29:47,518 | 172 solve_sudoku | DEBUG - OK [4,0]=1
+2026-02-03 10:29:47,518 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[3,1]
+2026-02-03 10:29:47,518 | 172 solve_sudoku | DEBUG - OK [4,1]=8
+2026-02-03 10:29:47,518 | 172 solve_sudoku | DEBUG - OK [4,2]=2
+2026-02-03 10:29:47,518 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[2,3]
+2026-02-03 10:29:47,519 | 185 is_valid | DEBUG - NG num(8) dup in row(4)
+2026-02-03 10:29:47,519 | 185 is_valid | DEBUG - NG num(2) dup in row(4)
+2026-02-03 10:29:47,519 | 185 is_valid | DEBUG - NG num(1) dup in row(4)
+2026-02-03 10:29:47,519 | 172 solve_sudoku | DEBUG - OK [4,3]=3
+2026-02-03 10:29:47,519 | 199 is_valid | DEBUG - NG num(5) dup in box[3,5]
+2026-02-03 10:29:47,519 | 199 is_valid | DEBUG - NG num(4) dup in box[3,3]
+2026-02-03 10:29:47,519 | 185 is_valid | DEBUG - NG num(1) dup in row(4)
+2026-02-03 10:29:47,519 | 172 solve_sudoku | DEBUG - OK [4,4]=7
+2026-02-03 10:29:47,519 | 185 is_valid | DEBUG - NG num(2) dup in row(4)
+2026-02-03 10:29:47,519 | 185 is_valid | DEBUG - NG num(1) dup in row(4)
+2026-02-03 10:29:47,519 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[3,5]
+2026-02-03 10:29:47,519 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[1,5]
+2026-02-03 10:29:47,520 | 185 is_valid | DEBUG - NG num(8) dup in row(4)
+2026-02-03 10:29:47,520 | 172 solve_sudoku | DEBUG - OK [4,5]=9
+2026-02-03 10:29:47,520 | 172 solve_sudoku | DEBUG - OK [4,6]=4
+2026-02-03 10:29:47,520 | 185 is_valid | DEBUG - NG num(9) dup in row(4)
+2026-02-03 10:29:47,520 | 172 solve_sudoku | DEBUG - OK [4,7]=5
+2026-02-03 10:29:47,520 | 185 is_valid | DEBUG - NG num(7) dup in row(4)
+2026-02-03 10:29:47,520 | 185 is_valid | DEBUG - NG num(3) dup in row(4)
+2026-02-03 10:29:47,520 | 185 is_valid | DEBUG - NG num(8) dup in row(4)
+2026-02-03 10:29:47,520 | 185 is_valid | DEBUG - NG num(2) dup in row(4)
+2026-02-03 10:29:47,520 | 185 is_valid | DEBUG - NG num(9) dup in row(4)
+2026-02-03 10:29:47,520 | 172 solve_sudoku | DEBUG - OK [4,8]=6
+2026-02-03 10:29:47,520 | 172 solve_sudoku | DEBUG - OK [5,0]=3
+2026-02-03 10:29:47,521 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[2,1]
+2026-02-03 10:29:47,521 | 172 solve_sudoku | DEBUG - OK [5,1]=4
+2026-02-03 10:29:47,521 | 199 is_valid | DEBUG - NG num(1) dup in box[4,0]
+2026-02-03 10:29:47,521 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[1,2]
+2026-02-03 10:29:47,521 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[0,2]
+2026-02-03 10:29:47,521 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[4,2]
+2026-02-03 10:29:47,521 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[3,2]
+2026-02-03 10:29:47,521 | 185 is_valid | DEBUG - NG num(3) dup in row(5)
+2026-02-03 10:29:47,521 | 199 is_valid | DEBUG - NG num(9) dup in box[3,1]
+2026-02-03 10:29:47,521 | 199 is_valid | DEBUG - NG num(8) dup in box[4,1]
+2026-02-03 10:29:47,521 | 185 is_valid | DEBUG - NG num(4) dup in row(5)
+2026-02-03 10:29:47,521 | 177 solve_sudoku | DEBUG - NG [5,1] -> retry
+2026-02-03 10:29:47,521 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[0,1]
+2026-02-03 10:29:47,521 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[3,1]
+2026-02-03 10:29:47,522 | 172 solve_sudoku | DEBUG - OK [5,1]=5
+2026-02-03 10:29:47,522 | 199 is_valid | DEBUG - NG num(1) dup in box[4,0]
+2026-02-03 10:29:47,522 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[0,2]
+2026-02-03 10:29:47,522 | 172 solve_sudoku | DEBUG - OK [5,2]=4
+2026-02-03 10:29:47,522 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[0,3]
+2026-02-03 10:29:47,522 | 185 is_valid | DEBUG - NG num(3) dup in row(5)
+2026-02-03 10:29:47,522 | 172 solve_sudoku | DEBUG - OK [5,3]=1
+2026-02-03 10:29:47,522 | 185 is_valid | DEBUG - NG num(4) dup in row(5)
+2026-02-03 10:29:47,522 | 172 solve_sudoku | DEBUG - OK [5,4]=6
+2026-02-03 10:29:47,522 | 185 is_valid | DEBUG - NG num(3) dup in row(5)
+2026-02-03 10:29:47,522 | 172 solve_sudoku | DEBUG - OK [5,5]=2
+2026-02-03 10:29:47,522 | 172 solve_sudoku | DEBUG - OK [5,6]=7
+2026-02-03 10:29:47,523 | 172 solve_sudoku | DEBUG - OK [5,7]=8
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(5) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(3) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(8) dup in row(5)
+2026-02-03 10:29:47,523 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[0,8]
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(4) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(1) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(2) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(6) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(7) dup in row(5)
+2026-02-03 10:29:47,523 | 177 solve_sudoku | DEBUG - NG [5,7] -> retry
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(3) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(2) dup in row(5)
+2026-02-03 10:29:47,523 | 185 is_valid | DEBUG - NG num(6) dup in row(5)
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(7) dup in row(5)
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(4) dup in row(5)
+2026-02-03 10:29:47,524 | 172 solve_sudoku | DEBUG - OK [5,7]=9
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(2) dup in row(5)
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(4) dup in row(5)
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(3) dup in row(5)
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(7) dup in row(5)
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(5) dup in row(5)
+2026-02-03 10:29:47,524 | 185 is_valid | DEBUG - NG num(6) dup in row(5)
+2026-02-03 10:29:47,524 | 172 solve_sudoku | DEBUG - OK [5,8]=8
+2026-02-03 10:29:47,524 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[4,0]
+2026-02-03 10:29:47,525 | 172 solve_sudoku | DEBUG - OK [6,0]=5
+2026-02-03 10:29:47,525 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[1,1]
+2026-02-03 10:29:47,525 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[0,1]
+2026-02-03 10:29:47,525 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[2,1]
+2026-02-03 10:29:47,525 | 172 solve_sudoku | DEBUG - OK [6,1]=4
+2026-02-03 10:29:47,525 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 10:29:47,525 | 172 solve_sudoku | DEBUG - OK [6,2]=8
+2026-02-03 10:29:47,525 | 172 solve_sudoku | DEBUG - OK [6,3]=9
+2026-02-03 10:29:47,525 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[5,4]
+2026-02-03 10:29:47,525 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[1,4]
+2026-02-03 10:29:47,525 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 10:29:47,525 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,525 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[0,4]
+2026-02-03 10:29:47,525 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 10:29:47,526 | 172 solve_sudoku | DEBUG - OK [6,4]=2
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 10:29:47,526 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[1,5]
+2026-02-03 10:29:47,526 | 172 solve_sudoku | DEBUG - OK [6,5]=1
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 10:29:47,526 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[5,6]
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 10:29:47,526 | 172 solve_sudoku | DEBUG - OK [6,6]=6
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 10:29:47,526 | 172 solve_sudoku | DEBUG - OK [6,7]=3
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 10:29:47,526 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 10:29:47,527 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[1,8]
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 10:29:47,527 | 177 solve_sudoku | DEBUG - NG [6,7] -> retry
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 10:29:47,527 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 10:29:47,528 | 172 solve_sudoku | DEBUG - OK [6,7]=7
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 10:29:47,528 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[3,8]
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 10:29:47,528 | 177 solve_sudoku | DEBUG - NG [6,7] -> retry
+2026-02-03 10:29:47,528 | 177 solve_sudoku | DEBUG - NG [6,6] -> retry
+2026-02-03 10:29:47,528 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[1,6]
+2026-02-03 10:29:47,528 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,528 | 177 solve_sudoku | DEBUG - NG [6,5] -> retry
+2026-02-03 10:29:47,528 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[2,5]
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,529 | 172 solve_sudoku | DEBUG - OK [6,5]=3
+2026-02-03 10:29:47,529 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[3,6]
+2026-02-03 10:29:47,529 | 172 solve_sudoku | DEBUG - OK [6,6]=6
+2026-02-03 10:29:47,529 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[0,7]
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 10:29:47,529 | 172 solve_sudoku | DEBUG - OK [6,7]=7
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 10:29:47,529 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 10:29:47,529 | 172 solve_sudoku | DEBUG - OK [6,8]=1
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[3,0]
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[5,0]
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[6,0]
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[2,0]
+2026-02-03 10:29:47,530 | 172 solve_sudoku | DEBUG - OK [7,0]=2
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[4,1]
+2026-02-03 10:29:47,530 | 172 solve_sudoku | DEBUG - OK [7,1]=6
+2026-02-03 10:29:47,530 | 185 is_valid | DEBUG - NG num(2) dup in row(7)
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[6,2]
+2026-02-03 10:29:47,530 | 185 is_valid | DEBUG - NG num(6) dup in row(7)
+2026-02-03 10:29:47,530 | 172 solve_sudoku | DEBUG - OK [7,2]=1
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[1,3]
+2026-02-03 10:29:47,530 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[6,3]
+2026-02-03 10:29:47,530 | 172 solve_sudoku | DEBUG - OK [7,3]=7
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(6) dup in row(7)
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(7) dup in row(7)
+2026-02-03 10:29:47,531 | 172 solve_sudoku | DEBUG - OK [7,4]=5
+2026-02-03 10:29:47,531 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[0,5]
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 10:29:47,531 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[6,5]
+2026-02-03 10:29:47,531 | 172 solve_sudoku | DEBUG - OK [7,5]=8
+2026-02-03 10:29:47,531 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[4,6]
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(8) dup in row(7)
+2026-02-03 10:29:47,531 | 172 solve_sudoku | DEBUG - OK [7,6]=9
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(8) dup in row(7)
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(6) dup in row(7)
+2026-02-03 10:29:47,531 | 185 is_valid | DEBUG - NG num(2) dup in row(7)
+2026-02-03 10:29:47,532 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 10:29:47,532 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 10:29:47,532 | 185 is_valid | DEBUG - NG num(7) dup in row(7)
+2026-02-03 10:29:47,532 | 172 solve_sudoku | DEBUG - OK [7,7]=3
+2026-02-03 10:29:47,532 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 10:29:47,532 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 10:29:47,532 | 172 solve_sudoku | DEBUG - OK [7,8]=4
+2026-02-03 10:29:47,532 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[4,0]
+2026-02-03 10:29:47,532 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[6,0]
+2026-02-03 10:29:47,532 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[3,0]
+2026-02-03 10:29:47,532 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[2,0]
+2026-02-03 10:29:47,532 | 172 solve_sudoku | DEBUG - OK [8,0]=7
+2026-02-03 10:29:47,533 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[4,1]
+2026-02-03 10:29:47,533 | 172 solve_sudoku | DEBUG - OK [8,1]=3
+2026-02-03 10:29:47,533 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[5,2]
+2026-02-03 10:29:47,533 | 185 is_valid | DEBUG - NG num(7) dup in row(8)
+2026-02-03 10:29:47,533 | 185 is_valid | DEBUG - NG num(3) dup in row(8)
+2026-02-03 10:29:47,533 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[1,2]
+2026-02-03 10:29:47,533 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[4,2]
+2026-02-03 10:29:47,533 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[6,2]
+2026-02-03 10:29:47,533 | 172 solve_sudoku | DEBUG - OK [8,2]=9
+2026-02-03 10:29:47,533 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[5,3]
+2026-02-03 10:29:47,534 | 185 is_valid | DEBUG - NG num(9) dup in row(8)
+2026-02-03 10:29:47,534 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[1,3]
+2026-02-03 10:29:47,534 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[2,3]
+2026-02-03 10:29:47,534 | 185 is_valid | DEBUG - NG num(3) dup in row(8)
+2026-02-03 10:29:47,534 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[0,3]
+2026-02-03 10:29:47,534 | 172 solve_sudoku | DEBUG - OK [8,3]=6
+2026-02-03 10:29:47,534 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[7,4]
+2026-02-03 10:29:47,534 | 185 is_valid | DEBUG - NG num(6) dup in row(8)
+2026-02-03 10:29:47,534 | 185 is_valid | DEBUG - NG num(7) dup in row(8)
+2026-02-03 10:29:47,534 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[6,4]
+2026-02-03 10:29:47,535 | 185 is_valid | DEBUG - NG num(9) dup in row(8)
+2026-02-03 10:29:47,535 | 185 is_valid | DEBUG - NG num(3) dup in row(8)
+2026-02-03 10:29:47,535 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[3,4]
+2026-02-03 10:29:47,535 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[1,4]
+2026-02-03 10:29:47,535 | 172 solve_sudoku | DEBUG - OK [8,4]=4
+2026-02-03 10:29:47,535 | 185 is_valid | DEBUG - NG num(9) dup in row(8)
+2026-02-03 10:29:47,535 | 185 is_valid | DEBUG - NG num(4) dup in row(8)
+2026-02-03 10:29:47,535 | 185 is_valid | DEBUG - NG num(7) dup in row(8)
+2026-02-03 10:29:47,535 | 172 solve_sudoku | DEBUG - OK [8,5]=1
+2026-02-03 10:29:47,535 | 185 is_valid | DEBUG - NG num(9) dup in row(8)
+2026-02-03 10:29:47,535 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[0,6]
+2026-02-03 10:29:47,535 | 185 is_valid | DEBUG - NG num(1) dup in row(8)
+2026-02-03 10:29:47,536 | 185 is_valid | DEBUG - NG num(4) dup in row(8)
+2026-02-03 10:29:47,536 | 185 is_valid | DEBUG - NG num(6) dup in row(8)
+2026-02-03 10:29:47,536 | 185 is_valid | DEBUG - NG num(3) dup in row(8)
+2026-02-03 10:29:47,536 | 172 solve_sudoku | DEBUG - OK [8,6]=2
+2026-02-03 10:29:47,536 | 185 is_valid | DEBUG - NG num(3) dup in row(8)
+2026-02-03 10:29:47,536 | 185 is_valid | DEBUG - NG num(9) dup in row(8)
+2026-02-03 10:29:47,536 | 185 is_valid | DEBUG - NG num(2) dup in row(8)
+2026-02-03 10:29:47,536 | 172 solve_sudoku | DEBUG - OK [8,7]=8
+2026-02-03 10:29:47,537 | 185 is_valid | DEBUG - NG num(9) dup in row(8)
+2026-02-03 10:29:47,537 | 185 is_valid | DEBUG - NG num(4) dup in row(8)
+2026-02-03 10:29:47,537 | 185 is_valid | DEBUG - NG num(7) dup in row(8)
+2026-02-03 10:29:47,537 | 185 is_valid | DEBUG - NG num(3) dup in row(8)
+2026-02-03 10:29:47,537 | 185 is_valid | DEBUG - NG num(1) dup in row(8)
+2026-02-03 10:29:47,537 | 185 is_valid | DEBUG - NG num(2) dup in row(8)
+2026-02-03 10:29:47,537 | 185 is_valid | DEBUG - NG num(6) dup in row(8)
+2026-02-03 10:29:47,537 | 172 solve_sudoku | DEBUG - OK [8,8]=5
+2026-02-03 10:29:47,537 | 163 solve_sudoku | DEBUG - retry_cnt=6
+2026-02-03 10:29:47,537 | 230 print_sudoku | DEBUG - 8 7 6 | 2 3 4 | 5 1 9    Debug> 45
+2026-02-03 10:29:47,537 | 230 print_sudoku | DEBUG - 9 2 5 | 8 1 6 | 3 4 7    Debug> 45
+2026-02-03 10:29:47,537 | 230 print_sudoku | DEBUG - 4 1 3 | 5 9 7 | 8 6 2    Debug> 45
+2026-02-03 10:29:47,537 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 10:29:47,538 | 230 print_sudoku | DEBUG - 6 9 7 | 4 8 5 | 1 2 3    Debug> 45
+2026-02-03 10:29:47,538 | 230 print_sudoku | DEBUG - 1 8 2 | 3 7 9 | 4 5 6    Debug> 45
+2026-02-03 10:29:47,538 | 230 print_sudoku | DEBUG - 3 5 4 | 1 6 2 | 7 9 8    Debug> 45
+2026-02-03 10:29:47,538 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 10:29:47,538 | 230 print_sudoku | DEBUG - 5 4 8 | 9 2 3 | 6 7 1    Debug> 45
+2026-02-03 10:29:47,538 | 230 print_sudoku | DEBUG - 2 6 1 | 7 5 8 | 9 3 4    Debug> 45
+2026-02-03 10:29:47,538 | 230 print_sudoku | DEBUG - 7 3 9 | 6 4 1 | 2 8 5    Debug> 45
+2026-02-03 10:29:47,538 | 236 print_sudoku | DEBUG - Debug> 45 45 45 45 45 45 45 45 45
+2026-02-03 10:29:49,877 | 526 draw_accept_difficulty | DEBUG - select difficulty=3
+2026-02-03 10:29:50,378 | 335 remove_numbers_2 | DEBUG - remove_max_from_num=[8, 5, 3, 4, 7, 5, 7, 6, 5]
+2026-02-03 10:29:50,378 | 339 remove_numbers_2 | DEBUG - remove_cnt_from_num=[0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-02-03 10:29:50,378 | 343 remove_numbers_2 | DEBUG - rows=[5, 4, 0, 2, 8, 7, 6, 3, 1]
+2026-02-03 10:29:50,378 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=3, num=1), remove_cnt=1/8
+2026-02-03 10:29:50,378 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=0, num=1), remove_cnt=2/8
+2026-02-03 10:29:50,378 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=7, num=1), remove_cnt=3/8
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=1, num=1), remove_cnt=4/8
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=5, num=1), remove_cnt=5/8
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=2, num=1), remove_cnt=6/8
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=8, num=1), remove_cnt=7/8
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=6, num=1), remove_cnt=8/8
+2026-02-03 10:29:50,379 | 343 remove_numbers_2 | DEBUG - rows=[8, 1, 4, 7, 3, 0, 6, 5, 2]
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=6, num=2), remove_cnt=1/5
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=1, num=2), remove_cnt=2/5
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=2, num=2), remove_cnt=3/5
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=0, num=2), remove_cnt=4/5
+2026-02-03 10:29:50,379 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=7, num=2), remove_cnt=5/5
+2026-02-03 10:29:50,380 | 343 remove_numbers_2 | DEBUG - rows=[4, 0, 5, 7, 8, 1, 2, 6, 3]
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=3, num=3), remove_cnt=1/3
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=4, num=3), remove_cnt=2/3
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=0, num=3), remove_cnt=3/3
+2026-02-03 10:29:50,380 | 343 remove_numbers_2 | DEBUG - rows=[4, 6, 7, 1, 3, 5, 2, 0, 8]
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=6, num=4), remove_cnt=1/4
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=1, num=4), remove_cnt=2/4
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=8, num=4), remove_cnt=3/4
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=7, num=4), remove_cnt=4/4
+2026-02-03 10:29:50,380 | 343 remove_numbers_2 | DEBUG - rows=[1, 4, 7, 0, 2, 5, 3, 8, 6]
+2026-02-03 10:29:50,380 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=2, num=5), remove_cnt=1/7
+2026-02-03 10:29:50,381 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=7, num=5), remove_cnt=2/7
+2026-02-03 10:29:50,381 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=4, num=5), remove_cnt=3/7
+2026-02-03 10:29:50,381 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=6, num=5), remove_cnt=4/7
+2026-02-03 10:29:50,381 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=3, num=5), remove_cnt=5/7
+2026-02-03 10:29:50,381 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=1, num=5), remove_cnt=6/7
+2026-02-03 10:29:50,381 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=5, num=5), remove_cnt=7/7
+2026-02-03 10:29:50,381 | 343 remove_numbers_2 | DEBUG - rows=[7, 0, 5, 6, 2, 4, 8, 3, 1]
+2026-02-03 10:29:50,382 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=1, num=6), remove_cnt=1/5
+2026-02-03 10:29:50,382 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=2, num=6), remove_cnt=2/5
+2026-02-03 10:29:50,382 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=4, num=6), remove_cnt=3/5
+2026-02-03 10:29:50,382 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=6, num=6), remove_cnt=4/5
+2026-02-03 10:29:50,382 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=7, num=6), remove_cnt=5/5
+2026-02-03 10:29:50,382 | 343 remove_numbers_2 | DEBUG - rows=[1, 0, 8, 4, 2, 7, 3, 6, 5]
+2026-02-03 10:29:50,383 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=8, num=7), remove_cnt=1/7
+2026-02-03 10:29:50,383 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=1, num=7), remove_cnt=2/7
+2026-02-03 10:29:50,383 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=0, num=7), remove_cnt=3/7
+2026-02-03 10:29:50,383 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=4, num=7), remove_cnt=4/7
+2026-02-03 10:29:50,383 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=5, num=7), remove_cnt=5/7
+2026-02-03 10:29:50,383 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=3, num=7), remove_cnt=6/7
+2026-02-03 10:29:50,383 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=2, num=7), remove_cnt=7/7
+2026-02-03 10:29:50,384 | 343 remove_numbers_2 | DEBUG - rows=[2, 3, 5, 7, 6, 4, 8, 1, 0]
+2026-02-03 10:29:50,384 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=6, num=8), remove_cnt=1/6
+2026-02-03 10:29:50,384 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=4, num=8), remove_cnt=2/6
+2026-02-03 10:29:50,384 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=8, num=8), remove_cnt=3/6
+2026-02-03 10:29:50,384 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=5, num=8), remove_cnt=4/6
+2026-02-03 10:29:50,384 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=2, num=8), remove_cnt=5/6
+2026-02-03 10:29:50,384 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=1, num=8), remove_cnt=6/6
+2026-02-03 10:29:50,384 | 343 remove_numbers_2 | DEBUG - rows=[7, 4, 3, 8, 5, 0, 6, 2, 1]
+2026-02-03 10:29:50,385 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=6, num=9), remove_cnt=1/5
+2026-02-03 10:29:50,385 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=5, num=9), remove_cnt=2/5
+2026-02-03 10:29:50,385 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=1, num=9), remove_cnt=3/5
+2026-02-03 10:29:50,385 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=2, num=9), remove_cnt=4/5
+2026-02-03 10:29:50,385 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=7, num=9), remove_cnt=5/5
+2026-02-03 10:29:50,385 | 386 remove_numbers_2 | DEBUG - 1-3: (4,0)=1,(4,2)=2, (7,0)=2,(7,2)=1 -> Restore(UnDelete):(7,2)=1
+2026-02-03 10:29:50,385 | 371 remove_numbers_2 | DEBUG - 1-1: (3,4)=8,(3,5)=5, (7,4)=5,(7,5)=8 -> Restore(UnDelete):(7,5)=8
+2026-02-03 10:29:50,385 | 405 remove_numbers_2 | DEBUG - 2-1: (4,0)=1,(5,0)=3, (4,3)=3,(5,3)=1 -> Restore(UnDelete):(5,3)=1
+2026-02-03 10:29:50,385 | 230 print_sudoku | DEBUG - 8 0 0 | 2 0 4 | 0 0 9 
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 9 0 0 | 8 1 6 | 3 0 0 
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 4 0 3 | 0 9 0 | 0 0 2 
+2026-02-03 10:29:50,386 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 6 0 0 | 4 0 0 | 0 0 3 
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 0 0 0 | 0 0 0 | 0 0 6 
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 0 0 4 | 1 0 2 | 7 0 0 
+2026-02-03 10:29:50,386 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 5 0 0 | 9 2 3 | 0 7 0 
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 0 0 1 | 0 0 8 | 0 3 0 
+2026-02-03 10:29:50,386 | 230 print_sudoku | DEBUG - 0 3 0 | 6 4 0 | 0 8 5 
+2026-02-03 10:29:52,057 | 850 main | DEBUG - MouseButtonDown (row=7,col=2)
+2026-02-03 10:29:54,209 | 850 main | DEBUG - MouseButtonDown (row=8,col=5)
+2026-02-03 10:29:54,793 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 10:29:54,793 | 935 main | DEBUG - Correct !!! (1 = 5 Left)
+2026-02-03 10:29:57,593 | 850 main | DEBUG - MouseButtonDown (row=4,col=0)
+2026-02-03 10:29:57,833 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 10:29:57,833 | 935 main | DEBUG - Correct !!! (1 = 4 Left)
+2026-02-03 10:30:00,305 | 850 main | DEBUG - MouseButtonDown (row=6,col=8)
+2026-02-03 10:30:00,529 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 10:30:00,529 | 935 main | DEBUG - Correct !!! (1 = 3 Left)
+2026-02-03 10:30:03,625 | 850 main | DEBUG - MouseButtonDown (row=2,col=8)
+2026-02-03 10:30:08,657 | 850 main | DEBUG - MouseButtonDown (row=8,col=1)
+2026-02-03 10:30:11,217 | 850 main | DEBUG - MouseButtonDown (row=0,col=4)
+2026-02-03 10:30:11,777 | 905 main | DEBUG - select_cell and Key Down (event.key=51)
+2026-02-03 10:30:11,777 | 935 main | DEBUG - Correct !!! (3 = 2 Left)
+2026-02-03 10:30:13,321 | 850 main | DEBUG - MouseButtonDown (row=4,col=3)
+2026-02-03 10:30:13,504 | 905 main | DEBUG - select_cell and Key Down (event.key=51)
+2026-02-03 10:30:13,505 | 935 main | DEBUG - Correct !!! (3 = 1 Left)
+2026-02-03 10:30:14,937 | 850 main | DEBUG - MouseButtonDown (row=5,col=0)
+2026-02-03 10:30:15,088 | 905 main | DEBUG - select_cell and Key Down (event.key=51)
+2026-02-03 10:30:15,089 | 935 main | DEBUG - Correct !!! (3 = 0 Left)
+2026-02-03 10:30:17,945 | 850 main | DEBUG - MouseButtonDown (row=8,col=4)
+2026-02-03 10:30:23,857 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 10:30:28,001 | 850 main | DEBUG - MouseButtonDown (row=8,col=3)
+2026-02-03 10:30:30,001 | 850 main | DEBUG - MouseButtonDown (row=5,col=4)
+2026-02-03 10:30:31,110 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 10:30:31,111 | 935 main | DEBUG - Correct !!! (6 = 4 Left)
+2026-02-03 10:30:35,249 | 850 main | DEBUG - MouseButtonDown (row=6,col=7)
+2026-02-03 10:30:37,625 | 850 main | DEBUG - MouseButtonDown (row=1,col=8)
+2026-02-03 10:30:38,297 | 905 main | DEBUG - select_cell and Key Down (event.key=55)
+2026-02-03 10:30:38,297 | 935 main | DEBUG - Correct !!! (7 = 6 Left)
+2026-02-03 10:30:44,521 | 850 main | DEBUG - MouseButtonDown (row=8,col=0)
+2026-02-03 10:30:45,489 | 905 main | DEBUG - select_cell and Key Down (event.key=55)
+2026-02-03 10:30:45,489 | 935 main | DEBUG - Correct !!! (7 = 5 Left)
+2026-02-03 10:30:48,041 | 850 main | DEBUG - MouseButtonDown (row=7,col=5)
+2026-02-03 10:30:53,241 | 850 main | DEBUG - MouseButtonDown (row=5,col=8)
+2026-02-03 10:30:53,976 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 10:30:53,977 | 935 main | DEBUG - Correct !!! (8 = 4 Left)
+2026-02-03 10:30:56,745 | 850 main | DEBUG - MouseButtonDown (row=1,col=0)
+2026-02-03 10:31:05,201 | 850 main | DEBUG - MouseButtonDown (row=6,col=4)
+2026-02-03 10:31:06,281 | 850 main | DEBUG - MouseButtonDown (row=7,col=0)
+2026-02-03 10:31:07,040 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 10:31:07,041 | 935 main | DEBUG - Correct !!! (2 = 4 Left)
+2026-02-03 10:31:08,313 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 10:31:08,608 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 10:31:08,609 | 935 main | DEBUG - Correct !!! (2 = 3 Left)
+2026-02-03 10:31:12,465 | 850 main | DEBUG - MouseButtonDown (row=8,col=5)
+2026-02-03 10:31:18,009 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 10:31:19,969 | 850 main | DEBUG - MouseButtonDown (row=8,col=1)
+2026-02-03 10:31:22,385 | 850 main | DEBUG - MouseButtonDown (row=8,col=4)
+2026-02-03 10:31:26,057 | 850 main | DEBUG - MouseButtonDown (row=7,col=8)
+2026-02-03 10:31:27,904 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 10:31:27,905 | 935 main | DEBUG - Correct !!! (4 = 3 Left)
+2026-02-03 10:31:29,377 | 850 main | DEBUG - MouseButtonDown (row=6,col=1)
+2026-02-03 10:31:29,537 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 10:31:29,537 | 935 main | DEBUG - Correct !!! (4 = 2 Left)
+2026-02-03 10:31:32,289 | 850 main | DEBUG - MouseButtonDown (row=1,col=7)
+2026-02-03 10:31:32,528 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 10:31:32,529 | 935 main | DEBUG - Correct !!! (4 = 1 Left)
+2026-02-03 10:31:33,513 | 850 main | DEBUG - MouseButtonDown (row=4,col=6)
+2026-02-03 10:31:33,704 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 10:31:33,705 | 935 main | DEBUG - Correct !!! (4 = 0 Left)
+2026-02-03 10:31:34,833 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 10:31:40,186 | 850 main | DEBUG - MouseButtonDown (row=8,col=3)
+2026-02-03 10:31:45,577 | 850 main | DEBUG - MouseButtonDown (row=8,col=0)
+2026-02-03 10:31:59,145 | 850 main | DEBUG - MouseButtonDown (row=8,col=7)
+2026-02-03 10:32:01,233 | 850 main | DEBUG - MouseButtonDown (row=2,col=6)
+2026-02-03 10:32:02,056 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 10:32:02,057 | 935 main | DEBUG - Correct !!! (8 = 3 Left)
+2026-02-03 10:32:05,601 | 850 main | DEBUG - MouseButtonDown (row=6,col=2)
+2026-02-03 10:32:06,008 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 10:32:06,009 | 935 main | DEBUG - Correct !!! (8 = 2 Left)
+2026-02-03 10:32:08,449 | 850 main | DEBUG - MouseButtonDown (row=8,col=2)
+2026-02-03 10:32:09,440 | 905 main | DEBUG - select_cell and Key Down (event.key=57)
+2026-02-03 10:32:09,441 | 935 main | DEBUG - Correct !!! (9 = 4 Left)
+2026-02-03 10:32:11,473 | 850 main | DEBUG - MouseButtonDown (row=7,col=6)
+2026-02-03 10:32:11,608 | 905 main | DEBUG - select_cell and Key Down (event.key=57)
+2026-02-03 10:32:11,609 | 935 main | DEBUG - Correct !!! (9 = 3 Left)
+2026-02-03 10:32:18,473 | 850 main | DEBUG - MouseButtonDown (row=6,col=6)
+2026-02-03 10:32:19,880 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 10:32:19,881 | 935 main | DEBUG - Correct !!! (6 = 3 Left)
+2026-02-03 10:32:23,601 | 850 main | DEBUG - MouseButtonDown (row=7,col=1)
+2026-02-03 10:32:23,760 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 10:32:23,761 | 935 main | DEBUG - Correct !!! (6 = 2 Left)
+2026-02-03 10:32:25,241 | 850 main | DEBUG - MouseButtonDown (row=0,col=2)
+2026-02-03 10:32:25,438 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 10:32:25,438 | 935 main | DEBUG - Correct !!! (6 = 1 Left)
+2026-02-03 10:32:26,177 | 850 main | DEBUG - MouseButtonDown (row=2,col=7)
+2026-02-03 10:32:26,360 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 10:32:26,360 | 935 main | DEBUG - Correct !!! (6 = 0 Left)
+2026-02-03 10:32:28,305 | 850 main | DEBUG - MouseButtonDown (row=6,col=8)
+2026-02-03 10:32:32,641 | 850 main | DEBUG - MouseButtonDown (row=2,col=1)
+2026-02-03 10:32:33,488 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 10:32:33,489 | 935 main | DEBUG - Correct !!! (1 = 2 Left)
+2026-02-03 10:32:38,705 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 10:32:43,441 | 850 main | DEBUG - MouseButtonDown (row=7,col=7)
+2026-02-03 10:32:45,905 | 850 main | DEBUG - MouseButtonDown (row=7,col=8)
+2026-02-03 10:32:48,553 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 10:32:59,921 | 850 main | DEBUG - MouseButtonDown (row=3,col=6)
+2026-02-03 10:33:00,240 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 10:33:00,240 | 920 main | DEBUG - Invalid Number !!! (5)
+2026-02-03 10:33:01,368 | 905 main | DEBUG - select_cell and Key Down (event.key=27)
+2026-02-03 10:33:01,369 | 907 main | DEBUG - BackSpace or Escape -> Remove Number(5)
+2026-02-03 10:33:02,073 | 850 main | DEBUG - MouseButtonDown (row=0,col=6)
+2026-02-03 10:33:02,624 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 10:33:02,624 | 935 main | DEBUG - Correct !!! (5 = 6 Left)
+2026-02-03 10:33:06,881 | 850 main | DEBUG - MouseButtonDown (row=6,col=6)
+2026-02-03 10:33:08,801 | 850 main | DEBUG - MouseButtonDown (row=6,col=7)
+2026-02-03 10:33:11,673 | 850 main | DEBUG - MouseButtonDown (row=0,col=1)
+2026-02-03 10:33:12,600 | 905 main | DEBUG - select_cell and Key Down (event.key=55)
+2026-02-03 10:33:12,600 | 935 main | DEBUG - Correct !!! (7 = 4 Left)
+2026-02-03 10:33:16,817 | 850 main | DEBUG - MouseButtonDown (row=8,col=7)
+2026-02-03 10:33:20,025 | 850 main | DEBUG - MouseButtonDown (row=7,col=6)
+2026-02-03 10:33:24,049 | 850 main | DEBUG - MouseButtonDown (row=6,col=8)
+2026-02-03 10:33:25,625 | 850 main | DEBUG - MouseButtonDown (row=0,col=7)
+2026-02-03 10:33:26,616 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 10:33:26,616 | 935 main | DEBUG - Correct !!! (1 = 1 Left)
+2026-02-03 10:33:27,881 | 850 main | DEBUG - MouseButtonDown (row=3,col=6)
+2026-02-03 10:33:28,072 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 10:33:28,072 | 935 main | DEBUG - Correct !!! (1 = 0 Left)
+2026-02-03 10:33:30,369 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 10:33:38,264 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 10:33:40,641 | 850 main | DEBUG - MouseButtonDown (row=5,col=1)
+2026-02-03 10:33:41,152 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 10:33:41,152 | 935 main | DEBUG - Correct !!! (5 = 5 Left)
+2026-02-03 10:33:45,593 | 850 main | DEBUG - MouseButtonDown (row=7,col=6)
+2026-02-03 10:33:47,264 | 850 main | DEBUG - MouseButtonDown (row=5,col=7)
+2026-02-03 10:33:48,136 | 905 main | DEBUG - select_cell and Key Down (event.key=57)
+2026-02-03 10:33:48,136 | 935 main | DEBUG - Correct !!! (9 = 2 Left)
+2026-02-03 10:33:51,649 | 850 main | DEBUG - MouseButtonDown (row=6,col=8)
+2026-02-03 10:33:52,936 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 10:33:56,249 | 850 main | DEBUG - MouseButtonDown (row=7,col=7)
+2026-02-03 10:33:58,481 | 850 main | DEBUG - MouseButtonDown (row=7,col=8)
+2026-02-03 10:33:59,817 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 10:34:02,185 | 850 main | DEBUG - MouseButtonDown (row=4,col=7)
+2026-02-03 10:34:03,264 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 10:34:03,264 | 935 main | DEBUG - Correct !!! (5 = 4 Left)
+2026-02-03 10:34:08,344 | 850 main | DEBUG - MouseButtonDown (row=3,col=7)
+2026-02-03 10:34:09,200 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 10:34:09,200 | 935 main | DEBUG - Correct !!! (2 = 2 Left)
+2026-02-03 10:34:17,121 | 850 main | DEBUG - MouseButtonDown (row=6,col=8)
+2026-02-03 10:34:18,657 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 10:34:23,993 | 850 main | DEBUG - MouseButtonDown (row=1,col=2)
+2026-02-03 10:34:24,752 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 10:34:24,752 | 920 main | DEBUG - Invalid Number !!! (2)
+2026-02-03 10:34:25,992 | 905 main | DEBUG - select_cell and Key Down (event.key=27)
+2026-02-03 10:34:25,992 | 907 main | DEBUG - BackSpace or Escape -> Remove Number(2)
+2026-02-03 10:34:26,465 | 850 main | DEBUG - MouseButtonDown (row=1,col=1)
+2026-02-03 10:34:27,032 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 10:34:27,033 | 935 main | DEBUG - Correct !!! (2 = 1 Left)
+2026-02-03 10:34:28,648 | 850 main | DEBUG - MouseButtonDown (row=4,col=2)
+2026-02-03 10:34:28,856 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 10:34:28,856 | 935 main | DEBUG - Correct !!! (2 = 0 Left)
+2026-02-03 10:34:30,633 | 850 main | DEBUG - MouseButtonDown (row=7,col=7)
+2026-02-03 10:34:32,072 | 850 main | DEBUG - MouseButtonDown (row=7,col=8)
+2026-02-03 10:34:33,064 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 10:34:35,217 | 850 main | DEBUG - MouseButtonDown (row=1,col=2)
+2026-02-03 10:34:35,984 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 10:34:35,984 | 935 main | DEBUG - Correct !!! (5 = 3 Left)
+2026-02-03 10:34:39,776 | 850 main | DEBUG - MouseButtonDown (row=8,col=3)
+2026-02-03 10:34:42,080 | 850 main | DEBUG - MouseButtonDown (row=8,col=0)
+2026-02-03 10:34:44,296 | 850 main | DEBUG - MouseButtonDown (row=3,col=2)
+2026-02-03 10:34:44,896 | 905 main | DEBUG - select_cell and Key Down (event.key=55)
+2026-02-03 10:34:44,896 | 935 main | DEBUG - Correct !!! (7 = 3 Left)
+2026-02-03 10:34:49,729 | 850 main | DEBUG - MouseButtonDown (row=8,col=7)
+2026-02-03 10:34:52,929 | 850 main | DEBUG - MouseButtonDown (row=7,col=6)
+2026-02-03 10:34:55,344 | 850 main | DEBUG - MouseButtonDown (row=6,col=8)
+2026-02-03 10:34:57,280 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 10:34:58,928 | 850 main | DEBUG - MouseButtonDown (row=7,col=7)
+2026-02-03 10:35:00,680 | 850 main | DEBUG - MouseButtonDown (row=7,col=8)
+2026-02-03 10:35:01,232 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 10:35:03,736 | 850 main | DEBUG - MouseButtonDown (row=3,col=4)
+2026-02-03 10:35:04,904 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 10:35:04,904 | 920 main | DEBUG - Invalid Number !!! (5)
+2026-02-03 10:35:04,973 | 802 main | INFO - Game Over !!! (error_cnt=3)
+2026-02-03 10:35:07,052 | 563 draw_ranking | INFO - Game Fail !!! csv file write ['2026-02-03 10:35:07', 3, 314, 'F']
+2026-02-03 10:35:07,134 | 648 draw_ranking | INFO - G-sudoku_v1.52.py logging End
+2026-02-03 17:56:22,529 | 106 <module> | INFO - ---------- <<< G-sudoku_v1.52.py logging Start >>> ----------
+2026-02-03 17:56:22,530 | 107 <module> | INFO - No of arguments=1
+2026-02-03 17:56:22,530 | 109 <module> | INFO - argument[0]=C:\Users\이해구\Documents\5.Develop\Python\@G-series\G-sudoku\G-sudoku_v1.52.py
+2026-02-03 17:56:22,531 | 111 <module> | DEBUG - file_full_name=C:\Users\이해구\Documents\5.Develop\Python\@G-series\G-sudoku\G-sudoku_v1.52.py
+2026-02-03 17:56:22,531 | 112 <module> | DEBUG - file_dir=C:\Users\이해구\Documents\5.Develop\Python\@G-series\G-sudoku
+2026-02-03 17:56:22,531 | 113 <module> | DEBUG - file_name=G-sudoku_v1.52.py
+2026-02-03 17:56:22,531 | 114 <module> | DEBUG - VERSION_INFO=1.52
+2026-02-03 17:56:23,121 | 172 solve_sudoku | DEBUG - OK [0,0]=5
+2026-02-03 17:56:23,121 | 172 solve_sudoku | DEBUG - OK [0,1]=2
+2026-02-03 17:56:23,121 | 172 solve_sudoku | DEBUG - OK [0,2]=9
+2026-02-03 17:56:23,121 | 185 is_valid | DEBUG - NG num(5) dup in row(0)
+2026-02-03 17:56:23,121 | 172 solve_sudoku | DEBUG - OK [0,3]=4
+2026-02-03 17:56:23,121 | 185 is_valid | DEBUG - NG num(5) dup in row(0)
+2026-02-03 17:56:23,121 | 185 is_valid | DEBUG - NG num(9) dup in row(0)
+2026-02-03 17:56:23,121 | 172 solve_sudoku | DEBUG - OK [0,4]=7
+2026-02-03 17:56:23,121 | 172 solve_sudoku | DEBUG - OK [0,5]=8
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(8) dup in row(0)
+2026-02-03 17:56:23,122 | 172 solve_sudoku | DEBUG - OK [0,6]=1
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(8) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(2) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(5) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(7) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(4) dup in row(0)
+2026-02-03 17:56:23,122 | 172 solve_sudoku | DEBUG - OK [0,7]=6
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(2) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(5) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(8) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(9) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(1) dup in row(0)
+2026-02-03 17:56:23,122 | 185 is_valid | DEBUG - NG num(7) dup in row(0)
+2026-02-03 17:56:23,123 | 172 solve_sudoku | DEBUG - OK [0,8]=3
+2026-02-03 17:56:23,123 | 199 is_valid | DEBUG - NG num(2) dup in box[0,1]
+2026-02-03 17:56:23,123 | 172 solve_sudoku | DEBUG - OK [1,0]=1
+2026-02-03 17:56:23,123 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[0,1]
+2026-02-03 17:56:23,123 | 172 solve_sudoku | DEBUG - OK [1,1]=8
+2026-02-03 17:56:23,123 | 172 solve_sudoku | DEBUG - OK [1,2]=3
+2026-02-03 17:56:23,123 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[0,3]
+2026-02-03 17:56:23,123 | 172 solve_sudoku | DEBUG - OK [1,3]=2
+2026-02-03 17:56:23,123 | 172 solve_sudoku | DEBUG - OK [1,4]=9
+2026-02-03 17:56:23,123 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 17:56:23,123 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,123 | 172 solve_sudoku | DEBUG - OK [1,5]=5
+2026-02-03 17:56:23,123 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 17:56:23,123 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,124 | 172 solve_sudoku | DEBUG - OK [1,6]=7
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(7) dup in row(1)
+2026-02-03 17:56:23,124 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[0,7]
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 17:56:23,124 | 172 solve_sudoku | DEBUG - OK [1,7]=4
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,124 | 199 is_valid | DEBUG - NG num(6) dup in box[0,7]
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,124 | 185 is_valid | DEBUG - NG num(5) dup in row(1)
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(4) dup in row(1)
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(7) dup in row(1)
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 17:56:23,125 | 177 solve_sudoku | DEBUG - NG [1,7] -> retry
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(5) dup in row(1)
+2026-02-03 17:56:23,125 | 177 solve_sudoku | DEBUG - NG [1,6] -> retry
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 17:56:23,125 | 172 solve_sudoku | DEBUG - OK [1,6]=4
+2026-02-03 17:56:23,125 | 172 solve_sudoku | DEBUG - OK [1,7]=7
+2026-02-03 17:56:23,125 | 199 is_valid | DEBUG - NG num(6) dup in box[0,7]
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(5) dup in row(1)
+2026-02-03 17:56:23,125 | 185 is_valid | DEBUG - NG num(4) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(7) dup in row(1)
+2026-02-03 17:56:23,126 | 177 solve_sudoku | DEBUG - NG [1,7] -> retry
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(5) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,126 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[0,7]
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(4) dup in row(1)
+2026-02-03 17:56:23,126 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,127 | 177 solve_sudoku | DEBUG - NG [1,6] -> retry
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,127 | 199 is_valid | DEBUG - NG num(6) dup in box[0,7]
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(5) dup in row(1)
+2026-02-03 17:56:23,127 | 177 solve_sudoku | DEBUG - NG [1,5] -> retry
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,127 | 172 solve_sudoku | DEBUG - OK [1,5]=6
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(2) dup in row(1)
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,127 | 172 solve_sudoku | DEBUG - OK [1,6]=7
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(7) dup in row(1)
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,127 | 185 is_valid | DEBUG - NG num(6) dup in row(1)
+2026-02-03 17:56:23,128 | 185 is_valid | DEBUG - NG num(1) dup in row(1)
+2026-02-03 17:56:23,128 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,128 | 172 solve_sudoku | DEBUG - OK [1,7]=4
+2026-02-03 17:56:23,128 | 185 is_valid | DEBUG - NG num(6) dup in row(1)
+2026-02-03 17:56:23,128 | 185 is_valid | DEBUG - NG num(8) dup in row(1)
+2026-02-03 17:56:23,128 | 185 is_valid | DEBUG - NG num(9) dup in row(1)
+2026-02-03 17:56:23,128 | 185 is_valid | DEBUG - NG num(7) dup in row(1)
+2026-02-03 17:56:23,128 | 185 is_valid | DEBUG - NG num(3) dup in row(1)
+2026-02-03 17:56:23,128 | 172 solve_sudoku | DEBUG - OK [1,8]=5
+2026-02-03 17:56:23,128 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[1,0]
+2026-02-03 17:56:23,128 | 172 solve_sudoku | DEBUG - OK [2,0]=6
+2026-02-03 17:56:23,128 | 199 is_valid | DEBUG - NG num(1) dup in box[1,0]
+2026-02-03 17:56:23,128 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[0,1]
+2026-02-03 17:56:23,128 | 172 solve_sudoku | DEBUG - OK [2,1]=7
+2026-02-03 17:56:23,129 | 199 is_valid | DEBUG - NG num(8) dup in box[1,1]
+2026-02-03 17:56:23,129 | 199 is_valid | DEBUG - NG num(5) dup in box[0,0]
+2026-02-03 17:56:23,129 | 185 is_valid | DEBUG - NG num(7) dup in row(2)
+2026-02-03 17:56:23,129 | 199 is_valid | DEBUG - NG num(2) dup in box[0,1]
+2026-02-03 17:56:23,129 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[1,2]
+2026-02-03 17:56:23,129 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[0,2]
+2026-02-03 17:56:23,129 | 172 solve_sudoku | DEBUG - OK [2,2]=4
+2026-02-03 17:56:23,129 | 172 solve_sudoku | DEBUG - OK [2,3]=5
+2026-02-03 17:56:23,129 | 185 is_valid | DEBUG - NG num(5) dup in row(2)
+2026-02-03 17:56:23,129 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[1,4]
+2026-02-03 17:56:23,129 | 172 solve_sudoku | DEBUG - OK [2,4]=3
+2026-02-03 17:56:23,129 | 185 is_valid | DEBUG - NG num(5) dup in row(2)
+2026-02-03 17:56:23,129 | 185 is_valid | DEBUG - NG num(6) dup in row(2)
+2026-02-03 17:56:23,129 | 199 is_valid | DEBUG - NG num(2) dup in box[1,3]
+2026-02-03 17:56:23,130 | 185 is_valid | DEBUG - NG num(7) dup in row(2)
+2026-02-03 17:56:23,130 | 185 is_valid | DEBUG - NG num(3) dup in row(2)
+2026-02-03 17:56:23,130 | 185 is_valid | DEBUG - NG num(4) dup in row(2)
+2026-02-03 17:56:23,130 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[0,5]
+2026-02-03 17:56:23,130 | 199 is_valid | DEBUG - NG num(9) dup in box[1,4]
+2026-02-03 17:56:23,130 | 172 solve_sudoku | DEBUG - OK [2,5]=1
+2026-02-03 17:56:23,130 | 185 is_valid | DEBUG - NG num(7) dup in row(2)
+2026-02-03 17:56:23,130 | 172 solve_sudoku | DEBUG - OK [2,6]=8
+2026-02-03 17:56:23,130 | 185 is_valid | DEBUG - NG num(5) dup in row(2)
+2026-02-03 17:56:23,130 | 185 is_valid | DEBUG - NG num(6) dup in row(2)
+2026-02-03 17:56:23,130 | 185 is_valid | DEBUG - NG num(7) dup in row(2)
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [2,7]=9
+2026-02-03 17:56:23,131 | 185 is_valid | DEBUG - NG num(1) dup in row(2)
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [2,8]=2
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [3,0]=4
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [3,1]=3
+2026-02-03 17:56:23,131 | 185 is_valid | DEBUG - NG num(4) dup in row(3)
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [3,2]=1
+2026-02-03 17:56:23,131 | 185 is_valid | DEBUG - NG num(3) dup in row(3)
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [3,3]=7
+2026-02-03 17:56:23,131 | 185 is_valid | DEBUG - NG num(3) dup in row(3)
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [3,4]=5
+2026-02-03 17:56:23,131 | 172 solve_sudoku | DEBUG - OK [3,5]=9
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(5) dup in row(3)
+2026-02-03 17:56:23,132 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[2,6]
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(4) dup in row(3)
+2026-02-03 17:56:23,132 | 172 solve_sudoku | DEBUG - OK [3,6]=6
+2026-02-03 17:56:23,132 | 172 solve_sudoku | DEBUG - OK [3,7]=8
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(9) dup in row(3)
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(1) dup in row(3)
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(6) dup in row(3)
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(8) dup in row(3)
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(4) dup in row(3)
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(5) dup in row(3)
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(3) dup in row(3)
+2026-02-03 17:56:23,132 | 185 is_valid | DEBUG - NG num(7) dup in row(3)
+2026-02-03 17:56:23,133 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[2,8]
+2026-02-03 17:56:23,133 | 177 solve_sudoku | DEBUG - NG [3,7] -> retry
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(7) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(3) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(4) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(9) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(1) dup in row(3)
+2026-02-03 17:56:23,133 | 172 solve_sudoku | DEBUG - OK [3,7]=2
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(5) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(7) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(1) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(3) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(2) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(4) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(6) dup in row(3)
+2026-02-03 17:56:23,133 | 185 is_valid | DEBUG - NG num(9) dup in row(3)
+2026-02-03 17:56:23,134 | 172 solve_sudoku | DEBUG - OK [3,8]=8
+2026-02-03 17:56:23,134 | 172 solve_sudoku | DEBUG - OK [4,0]=7
+2026-02-03 17:56:23,134 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[3,1]
+2026-02-03 17:56:23,134 | 199 is_valid | DEBUG - NG num(1) dup in box[3,2]
+2026-02-03 17:56:23,134 | 172 solve_sudoku | DEBUG - OK [4,1]=9
+2026-02-03 17:56:23,134 | 172 solve_sudoku | DEBUG - OK [4,2]=6
+2026-02-03 17:56:23,134 | 172 solve_sudoku | DEBUG - OK [4,3]=1
+2026-02-03 17:56:23,134 | 185 is_valid | DEBUG - NG num(6) dup in row(4)
+2026-02-03 17:56:23,134 | 185 is_valid | DEBUG - NG num(7) dup in row(4)
+2026-02-03 17:56:23,134 | 172 solve_sudoku | DEBUG - OK [4,4]=8
+2026-02-03 17:56:23,134 | 185 is_valid | DEBUG - NG num(7) dup in row(4)
+2026-02-03 17:56:23,134 | 185 is_valid | DEBUG - NG num(8) dup in row(4)
+2026-02-03 17:56:23,134 | 185 is_valid | DEBUG - NG num(9) dup in row(4)
+2026-02-03 17:56:23,135 | 172 solve_sudoku | DEBUG - OK [4,5]=2
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(2) dup in row(4)
+2026-02-03 17:56:23,135 | 172 solve_sudoku | DEBUG - OK [4,6]=5
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(8) dup in row(4)
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(9) dup in row(4)
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(5) dup in row(4)
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(2) dup in row(4)
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(7) dup in row(4)
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(6) dup in row(4)
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(1) dup in row(4)
+2026-02-03 17:56:23,135 | 172 solve_sudoku | DEBUG - OK [4,7]=3
+2026-02-03 17:56:23,135 | 185 is_valid | DEBUG - NG num(8) dup in row(4)
+2026-02-03 17:56:23,135 | 172 solve_sudoku | DEBUG - OK [4,8]=4
+2026-02-03 17:56:23,135 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[4,0]
+2026-02-03 17:56:23,135 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[3,0]
+2026-02-03 17:56:23,136 | 199 is_valid | DEBUG - NG num(3) dup in box[3,1]
+2026-02-03 17:56:23,136 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[1,0]
+2026-02-03 17:56:23,136 | 199 is_valid | DEBUG - NG num(9) dup in box[4,1]
+2026-02-03 17:56:23,136 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[2,0]
+2026-02-03 17:56:23,136 | 172 solve_sudoku | DEBUG - OK [5,0]=2
+2026-02-03 17:56:23,136 | 185 is_valid | DEBUG - NG num(2) dup in row(5)
+2026-02-03 17:56:23,136 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[4,1]
+2026-02-03 17:56:23,136 | 199 is_valid | DEBUG - NG num(4) dup in box[3,0]
+2026-02-03 17:56:23,136 | 199 is_valid | DEBUG - NG num(1) dup in box[3,2]
+2026-02-03 17:56:23,136 | 199 is_valid | DEBUG - NG num(6) dup in box[4,2]
+2026-02-03 17:56:23,136 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[2,1]
+2026-02-03 17:56:23,136 | 172 solve_sudoku | DEBUG - OK [5,1]=5
+2026-02-03 17:56:23,136 | 172 solve_sudoku | DEBUG - OK [5,2]=8
+2026-02-03 17:56:23,137 | 199 is_valid | DEBUG - NG num(9) dup in box[3,5]
+2026-02-03 17:56:23,137 | 185 is_valid | DEBUG - NG num(5) dup in row(5)
+2026-02-03 17:56:23,137 | 172 solve_sudoku | DEBUG - OK [5,3]=3
+2026-02-03 17:56:23,137 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[1,4]
+2026-02-03 17:56:23,137 | 172 solve_sudoku | DEBUG - OK [5,4]=6
+2026-02-03 17:56:23,137 | 185 is_valid | DEBUG - NG num(3) dup in row(5)
+2026-02-03 17:56:23,137 | 185 is_valid | DEBUG - NG num(6) dup in row(5)
+2026-02-03 17:56:23,137 | 185 is_valid | DEBUG - NG num(2) dup in row(5)
+2026-02-03 17:56:23,137 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[3,5]
+2026-02-03 17:56:23,137 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[2,5]
+2026-02-03 17:56:23,137 | 185 is_valid | DEBUG - NG num(5) dup in row(5)
+2026-02-03 17:56:23,138 | 185 is_valid | DEBUG - NG num(8) dup in row(5)
+2026-02-03 17:56:23,138 | 172 solve_sudoku | DEBUG - OK [5,5]=4
+2026-02-03 17:56:23,138 | 185 is_valid | DEBUG - NG num(2) dup in row(5)
+2026-02-03 17:56:23,138 | 172 solve_sudoku | DEBUG - OK [5,6]=9
+2026-02-03 17:56:23,138 | 172 solve_sudoku | DEBUG - OK [5,7]=1
+2026-02-03 17:56:23,138 | 185 is_valid | DEBUG - NG num(2) dup in row(5)
+2026-02-03 17:56:23,138 | 172 solve_sudoku | DEBUG - OK [5,8]=7
+2026-02-03 17:56:23,138 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[5,0]
+2026-02-03 17:56:23,138 | 172 solve_sudoku | DEBUG - OK [6,0]=3
+2026-02-03 17:56:23,138 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[4,1]
+2026-02-03 17:56:23,138 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[5,1]
+2026-02-03 17:56:23,138 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[2,1]
+2026-02-03 17:56:23,138 | 172 solve_sudoku | DEBUG - OK [6,1]=6
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,139 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[2,2]
+2026-02-03 17:56:23,139 | 172 solve_sudoku | DEBUG - OK [6,2]=7
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,139 | 172 solve_sudoku | DEBUG - OK [6,3]=8
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,139 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[3,4]
+2026-02-03 17:56:23,139 | 172 solve_sudoku | DEBUG - OK [6,4]=2
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,139 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,139 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[5,5]
+2026-02-03 17:56:23,140 | 172 solve_sudoku | DEBUG - OK [6,5]=5
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,140 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[5,6]
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,140 | 172 solve_sudoku | DEBUG - OK [6,6]=4
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,140 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[2,7]
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,140 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[5,7]
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,140 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,141 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,141 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,141 | 177 solve_sudoku | DEBUG - NG [6,6] -> retry
+2026-02-03 17:56:23,141 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[0,6]
+2026-02-03 17:56:23,141 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,141 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,141 | 177 solve_sudoku | DEBUG - NG [6,5] -> retry
+2026-02-03 17:56:23,141 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,141 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,141 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[3,5]
+2026-02-03 17:56:23,141 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[2,5]
+2026-02-03 17:56:23,141 | 177 solve_sudoku | DEBUG - NG [6,4] -> retry
+2026-02-03 17:56:23,141 | 172 solve_sudoku | DEBUG - OK [6,4]=4
+2026-02-03 17:56:23,142 | 172 solve_sudoku | DEBUG - OK [6,5]=5
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,142 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[0,6]
+2026-02-03 17:56:23,142 | 172 solve_sudoku | DEBUG - OK [6,6]=2
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,142 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[5,7]
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,142 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,143 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[2,7]
+2026-02-03 17:56:23,143 | 177 solve_sudoku | DEBUG - NG [6,6] -> retry
+2026-02-03 17:56:23,143 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[5,6]
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,143 | 177 solve_sudoku | DEBUG - NG [6,5] -> retry
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,143 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[2,5]
+2026-02-03 17:56:23,143 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[4,5]
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,143 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,144 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[3,5]
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,144 | 177 solve_sudoku | DEBUG - NG [6,4] -> retry
+2026-02-03 17:56:23,144 | 172 solve_sudoku | DEBUG - OK [6,4]=1
+2026-02-03 17:56:23,144 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[4,5]
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,144 | 172 solve_sudoku | DEBUG - OK [6,5]=5
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,144 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,145 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[5,6]
+2026-02-03 17:56:23,145 | 172 solve_sudoku | DEBUG - OK [6,6]=2
+2026-02-03 17:56:23,145 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[1,7]
+2026-02-03 17:56:23,145 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,145 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,145 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,145 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[2,7]
+2026-02-03 17:56:23,145 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,145 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,145 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,145 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,146 | 177 solve_sudoku | DEBUG - NG [6,6] -> retry
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,146 | 172 solve_sudoku | DEBUG - OK [6,6]=4
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,146 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[3,7]
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,146 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[2,7]
+2026-02-03 17:56:23,146 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,146 | 177 solve_sudoku | DEBUG - NG [6,6] -> retry
+2026-02-03 17:56:23,147 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,147 | 177 solve_sudoku | DEBUG - NG [6,5] -> retry
+2026-02-03 17:56:23,147 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[5,5]
+2026-02-03 17:56:23,147 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[3,5]
+2026-02-03 17:56:23,147 | 177 solve_sudoku | DEBUG - NG [6,4] -> retry
+2026-02-03 17:56:23,147 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,147 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[1,4]
+2026-02-03 17:56:23,147 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,147 | 177 solve_sudoku | DEBUG - NG [6,3] -> retry
+2026-02-03 17:56:23,147 | 191 is_valid | DEBUG - NG num(1) dup(col) in col[4,3]
+2026-02-03 17:56:23,147 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,147 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[2,3]
+2026-02-03 17:56:23,147 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[0,3]
+2026-02-03 17:56:23,147 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[1,3]
+2026-02-03 17:56:23,147 | 172 solve_sudoku | DEBUG - OK [6,3]=9
+2026-02-03 17:56:23,148 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[3,4]
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,148 | 172 solve_sudoku | DEBUG - OK [6,4]=1
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,148 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[5,5]
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,148 | 172 solve_sudoku | DEBUG - OK [6,5]=5
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,148 | 172 solve_sudoku | DEBUG - OK [6,6]=2
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,148 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,149 | 172 solve_sudoku | DEBUG - OK [6,7]=8
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,149 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[4,8]
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,149 | 177 solve_sudoku | DEBUG - NG [6,7] -> retry
+2026-02-03 17:56:23,149 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[1,7]
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,149 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,149 | 177 solve_sudoku | DEBUG - NG [6,6] -> retry
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,150 | 172 solve_sudoku | DEBUG - OK [6,6]=4
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,150 | 172 solve_sudoku | DEBUG - OK [6,7]=8
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(8) dup in row(6)
+2026-02-03 17:56:23,150 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[2,8]
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,150 | 177 solve_sudoku | DEBUG - NG [6,7] -> retry
+2026-02-03 17:56:23,150 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,151 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[3,7]
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,151 | 177 solve_sudoku | DEBUG - NG [6,6] -> retry
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(3) dup in row(6)
+2026-02-03 17:56:23,151 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[2,6]
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,151 | 177 solve_sudoku | DEBUG - NG [6,5] -> retry
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(7) dup in row(6)
+2026-02-03 17:56:23,151 | 185 is_valid | DEBUG - NG num(1) dup in row(6)
+2026-02-03 17:56:23,152 | 191 is_valid | DEBUG - NG num(8) dup(col) in col[0,5]
+2026-02-03 17:56:23,152 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[4,5]
+2026-02-03 17:56:23,152 | 177 solve_sudoku | DEBUG - NG [6,4] -> retry
+2026-02-03 17:56:23,152 | 172 solve_sudoku | DEBUG - OK [6,4]=2
+2026-02-03 17:56:23,152 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,152 | 172 solve_sudoku | DEBUG - OK [6,5]=5
+2026-02-03 17:56:23,152 | 172 solve_sudoku | DEBUG - OK [6,6]=4
+2026-02-03 17:56:23,152 | 185 is_valid | DEBUG - NG num(9) dup in row(6)
+2026-02-03 17:56:23,152 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,152 | 185 is_valid | DEBUG - NG num(2) dup in row(6)
+2026-02-03 17:56:23,152 | 185 is_valid | DEBUG - NG num(4) dup in row(6)
+2026-02-03 17:56:23,152 | 185 is_valid | DEBUG - NG num(5) dup in row(6)
+2026-02-03 17:56:23,152 | 172 solve_sudoku | DEBUG - OK [6,7]=8
+2026-02-03 17:56:23,152 | 185 is_valid | DEBUG - NG num(6) dup in row(6)
+2026-02-03 17:56:23,152 | 172 solve_sudoku | DEBUG - OK [6,8]=1
+2026-02-03 17:56:23,153 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[2,0]
+2026-02-03 17:56:23,153 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[0,0]
+2026-02-03 17:56:23,153 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[4,0]
+2026-02-03 17:56:23,153 | 172 solve_sudoku | DEBUG - OK [7,0]=9
+2026-02-03 17:56:23,153 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[0,1]
+2026-02-03 17:56:23,153 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[3,1]
+2026-02-03 17:56:23,153 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,153 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[6,1]
+2026-02-03 17:56:23,153 | 172 solve_sudoku | DEBUG - OK [7,1]=4
+2026-02-03 17:56:23,153 | 185 is_valid | DEBUG - NG num(4) dup in row(7)
+2026-02-03 17:56:23,153 | 172 solve_sudoku | DEBUG - OK [7,2]=5
+2026-02-03 17:56:23,154 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,154 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[5,3]
+2026-02-03 17:56:23,154 | 185 is_valid | DEBUG - NG num(4) dup in row(7)
+2026-02-03 17:56:23,154 | 172 solve_sudoku | DEBUG - OK [7,3]=8
+2026-02-03 17:56:23,154 | 185 is_valid | DEBUG - NG num(4) dup in row(7)
+2026-02-03 17:56:23,154 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,154 | 185 is_valid | DEBUG - NG num(8) dup in row(7)
+2026-02-03 17:56:23,154 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[6,4]
+2026-02-03 17:56:23,154 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[0,4]
+2026-02-03 17:56:23,154 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 17:56:23,154 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[5,4]
+2026-02-03 17:56:23,155 | 172 solve_sudoku | DEBUG - OK [7,4]=1
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(4) dup in row(7)
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 17:56:23,155 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[4,5]
+2026-02-03 17:56:23,155 | 172 solve_sudoku | DEBUG - OK [7,5]=7
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(7) dup in row(7)
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(4) dup in row(7)
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(8) dup in row(7)
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 17:56:23,155 | 172 solve_sudoku | DEBUG - OK [7,6]=2
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(2) dup in row(7)
+2026-02-03 17:56:23,155 | 185 is_valid | DEBUG - NG num(4) dup in row(7)
+2026-02-03 17:56:23,156 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 17:56:23,156 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[0,7]
+2026-02-03 17:56:23,156 | 185 is_valid | DEBUG - NG num(7) dup in row(7)
+2026-02-03 17:56:23,156 | 185 is_valid | DEBUG - NG num(8) dup in row(7)
+2026-02-03 17:56:23,156 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 17:56:23,156 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,156 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[4,7]
+2026-02-03 17:56:23,156 | 177 solve_sudoku | DEBUG - NG [7,6] -> retry
+2026-02-03 17:56:23,156 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[3,6]
+2026-02-03 17:56:23,156 | 172 solve_sudoku | DEBUG - OK [7,6]=3
+2026-02-03 17:56:23,156 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[0,7]
+2026-02-03 17:56:23,156 | 185 is_valid | DEBUG - NG num(8) dup in row(7)
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(3) dup in row(7)
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(4) dup in row(7)
+2026-02-03 17:56:23,157 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[3,7]
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(7) dup in row(7)
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 17:56:23,157 | 177 solve_sudoku | DEBUG - NG [7,6] -> retry
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 17:56:23,157 | 177 solve_sudoku | DEBUG - NG [7,5] -> retry
+2026-02-03 17:56:23,157 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[1,5]
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,157 | 172 solve_sudoku | DEBUG - OK [7,5]=3
+2026-02-03 17:56:23,157 | 185 is_valid | DEBUG - NG num(1) dup in row(7)
+2026-02-03 17:56:23,158 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[3,6]
+2026-02-03 17:56:23,158 | 172 solve_sudoku | DEBUG - OK [7,6]=2
+2026-02-03 17:56:23,158 | 185 is_valid | DEBUG - NG num(2) dup in row(7)
+2026-02-03 17:56:23,158 | 185 is_valid | DEBUG - NG num(5) dup in row(7)
+2026-02-03 17:56:23,158 | 172 solve_sudoku | DEBUG - OK [7,7]=7
+2026-02-03 17:56:23,158 | 185 is_valid | DEBUG - NG num(3) dup in row(7)
+2026-02-03 17:56:23,158 | 185 is_valid | DEBUG - NG num(9) dup in row(7)
+2026-02-03 17:56:23,158 | 172 solve_sudoku | DEBUG - OK [7,8]=6
+2026-02-03 17:56:23,158 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[2,0]
+2026-02-03 17:56:23,158 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[5,0]
+2026-02-03 17:56:23,158 | 172 solve_sudoku | DEBUG - OK [8,0]=8
+2026-02-03 17:56:23,158 | 191 is_valid | DEBUG - NG num(2) dup(col) in col[0,1]
+2026-02-03 17:56:23,159 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[2,1]
+2026-02-03 17:56:23,159 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[3,1]
+2026-02-03 17:56:23,159 | 185 is_valid | DEBUG - NG num(8) dup in row(8)
+2026-02-03 17:56:23,159 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[5,1]
+2026-02-03 17:56:23,159 | 172 solve_sudoku | DEBUG - OK [8,1]=1
+2026-02-03 17:56:23,159 | 191 is_valid | DEBUG - NG num(6) dup(col) in col[4,2]
+2026-02-03 17:56:23,159 | 191 is_valid | DEBUG - NG num(7) dup(col) in col[6,2]
+2026-02-03 17:56:23,159 | 191 is_valid | DEBUG - NG num(3) dup(col) in col[1,2]
+2026-02-03 17:56:23,160 | 172 solve_sudoku | DEBUG - OK [8,2]=2
+2026-02-03 17:56:23,160 | 191 is_valid | DEBUG - NG num(4) dup(col) in col[0,3]
+2026-02-03 17:56:23,160 | 172 solve_sudoku | DEBUG - OK [8,3]=6
+2026-02-03 17:56:23,160 | 185 is_valid | DEBUG - NG num(8) dup in row(8)
+2026-02-03 17:56:23,160 | 172 solve_sudoku | DEBUG - OK [8,4]=4
+2026-02-03 17:56:23,160 | 185 is_valid | DEBUG - NG num(1) dup in row(8)
+2026-02-03 17:56:23,160 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[6,5]
+2026-02-03 17:56:23,161 | 185 is_valid | DEBUG - NG num(6) dup in row(8)
+2026-02-03 17:56:23,161 | 172 solve_sudoku | DEBUG - OK [8,5]=7
+2026-02-03 17:56:23,161 | 185 is_valid | DEBUG - NG num(4) dup in row(8)
+2026-02-03 17:56:23,161 | 185 is_valid | DEBUG - NG num(1) dup in row(8)
+2026-02-03 17:56:23,161 | 185 is_valid | DEBUG - NG num(6) dup in row(8)
+2026-02-03 17:56:23,161 | 191 is_valid | DEBUG - NG num(5) dup(col) in col[4,6]
+2026-02-03 17:56:23,161 | 185 is_valid | DEBUG - NG num(2) dup in row(8)
+2026-02-03 17:56:23,162 | 185 is_valid | DEBUG - NG num(7) dup in row(8)
+2026-02-03 17:56:23,162 | 172 solve_sudoku | DEBUG - OK [8,6]=3
+2026-02-03 17:56:23,162 | 185 is_valid | DEBUG - NG num(8) dup in row(8)
+2026-02-03 17:56:23,162 | 185 is_valid | DEBUG - NG num(6) dup in row(8)
+2026-02-03 17:56:23,162 | 191 is_valid | DEBUG - NG num(9) dup(col) in col[2,7]
+2026-02-03 17:56:23,162 | 172 solve_sudoku | DEBUG - OK [8,7]=5
+2026-02-03 17:56:23,162 | 185 is_valid | DEBUG - NG num(8) dup in row(8)
+2026-02-03 17:56:23,162 | 172 solve_sudoku | DEBUG - OK [8,8]=9
+2026-02-03 17:56:23,162 | 163 solve_sudoku | DEBUG - retry_cnt=26
+2026-02-03 17:56:23,162 | 230 print_sudoku | DEBUG - 5 2 9 | 4 7 8 | 1 6 3    Debug> 45
+2026-02-03 17:56:23,162 | 230 print_sudoku | DEBUG - 1 8 3 | 2 9 6 | 7 4 5    Debug> 45
+2026-02-03 17:56:23,163 | 230 print_sudoku | DEBUG - 6 7 4 | 5 3 1 | 8 9 2    Debug> 45
+2026-02-03 17:56:23,163 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 17:56:23,163 | 230 print_sudoku | DEBUG - 4 3 1 | 7 5 9 | 6 2 8    Debug> 45
+2026-02-03 17:56:23,163 | 230 print_sudoku | DEBUG - 7 9 6 | 1 8 2 | 5 3 4    Debug> 45
+2026-02-03 17:56:23,163 | 230 print_sudoku | DEBUG - 2 5 8 | 3 6 4 | 9 1 7    Debug> 45
+2026-02-03 17:56:23,163 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 17:56:23,163 | 230 print_sudoku | DEBUG - 3 6 7 | 9 2 5 | 4 8 1    Debug> 45
+2026-02-03 17:56:23,163 | 230 print_sudoku | DEBUG - 9 4 5 | 8 1 3 | 2 7 6    Debug> 45
+2026-02-03 17:56:23,163 | 230 print_sudoku | DEBUG - 8 1 2 | 6 4 7 | 3 5 9    Debug> 45
+2026-02-03 17:56:23,163 | 236 print_sudoku | DEBUG - Debug> 45 45 45 45 45 45 45 45 45
+2026-02-03 17:56:24,593 | 526 draw_accept_difficulty | DEBUG - select difficulty=3
+2026-02-03 17:56:25,095 | 335 remove_numbers_2 | DEBUG - remove_max_from_num=[7, 6, 4, 5, 7, 5, 3, 8, 5]
+2026-02-03 17:56:25,095 | 339 remove_numbers_2 | DEBUG - remove_cnt_from_num=[0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-02-03 17:56:25,095 | 343 remove_numbers_2 | DEBUG - rows=[7, 0, 3, 5, 2, 1, 8, 6, 4]
+2026-02-03 17:56:25,095 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=4, num=1), remove_cnt=1/7
+2026-02-03 17:56:25,095 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=6, num=1), remove_cnt=2/7
+2026-02-03 17:56:25,095 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=2, num=1), remove_cnt=3/7
+2026-02-03 17:56:25,095 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=7, num=1), remove_cnt=4/7
+2026-02-03 17:56:25,095 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=5, num=1), remove_cnt=5/7
+2026-02-03 17:56:25,095 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=0, num=1), remove_cnt=6/7
+2026-02-03 17:56:25,095 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=1, num=1), remove_cnt=7/7
+2026-02-03 17:56:25,095 | 343 remove_numbers_2 | DEBUG - rows=[2, 6, 3, 5, 7, 1, 8, 4, 0]
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=8, num=2), remove_cnt=1/6
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=4, num=2), remove_cnt=2/6
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=7, num=2), remove_cnt=3/6
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=0, num=2), remove_cnt=4/6
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=6, num=2), remove_cnt=5/6
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=3, num=2), remove_cnt=6/6
+2026-02-03 17:56:25,096 | 343 remove_numbers_2 | DEBUG - rows=[8, 3, 1, 7, 6, 4, 2, 0, 5]
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=6, num=3), remove_cnt=1/4
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=1, num=3), remove_cnt=2/4
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=2, num=3), remove_cnt=3/4
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=5, num=3), remove_cnt=4/4
+2026-02-03 17:56:25,096 | 343 remove_numbers_2 | DEBUG - rows=[7, 3, 8, 1, 4, 5, 2, 0, 6]
+2026-02-03 17:56:25,096 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=1, num=4), remove_cnt=1/5
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=0, num=4), remove_cnt=2/5
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=4, num=4), remove_cnt=3/5
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=7, num=4), remove_cnt=4/5
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=8, num=4), remove_cnt=5/5
+2026-02-03 17:56:25,097 | 343 remove_numbers_2 | DEBUG - rows=[7, 5, 0, 6, 2, 8, 4, 1, 3]
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=2, num=5), remove_cnt=1/7
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=1, num=5), remove_cnt=2/7
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=0, num=5), remove_cnt=3/7
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=5, num=5), remove_cnt=4/7
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=3, num=5), remove_cnt=5/7
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=7, num=5), remove_cnt=6/7
+2026-02-03 17:56:25,097 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=6, num=5), remove_cnt=7/7
+2026-02-03 17:56:25,098 | 343 remove_numbers_2 | DEBUG - rows=[0, 6, 7, 2, 1, 5, 3, 4, 8]
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=7, num=6), remove_cnt=1/5
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=1, num=6), remove_cnt=2/5
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=8, num=6), remove_cnt=3/5
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=0, num=6), remove_cnt=4/5
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=5, num=6), remove_cnt=5/5
+2026-02-03 17:56:25,098 | 343 remove_numbers_2 | DEBUG - rows=[2, 8, 0, 6, 5, 7, 1, 3, 4]
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=1, num=7), remove_cnt=1/3
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=5, num=7), remove_cnt=2/3
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=4, num=7), remove_cnt=3/3
+2026-02-03 17:56:25,098 | 343 remove_numbers_2 | DEBUG - rows=[4, 0, 1, 2, 3, 5, 6, 8, 7]
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=4, num=8), remove_cnt=1/8
+2026-02-03 17:56:25,098 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=5, num=8), remove_cnt=2/8
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=1,c=1, num=8), remove_cnt=3/8
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=6, num=8), remove_cnt=4/8
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=3,c=8, num=8), remove_cnt=5/8
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=2, num=8), remove_cnt=6/8
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=6,c=7, num=8), remove_cnt=7/8
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=8,c=0, num=8), remove_cnt=8/8
+2026-02-03 17:56:25,099 | 343 remove_numbers_2 | DEBUG - rows=[0, 5, 4, 7, 2, 1, 3, 6, 8]
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=0,c=2, num=9), remove_cnt=1/5
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=5,c=6, num=9), remove_cnt=2/5
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=4,c=1, num=9), remove_cnt=3/5
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=7,c=0, num=9), remove_cnt=4/5
+2026-02-03 17:56:25,099 | 348 remove_numbers_2 | DEBUG - removed (r=2,c=7, num=9), remove_cnt=5/5
+2026-02-03 17:56:25,099 | 386 remove_numbers_2 | DEBUG - 1-3: (0,0)=5,(0,2)=9, (7,0)=9,(7,2)=5 -> Restore(UnDelete):(7,2)=5
+2026-02-03 17:56:25,099 | 371 remove_numbers_2 | DEBUG - 1-1: (1,0)=1,(1,1)=8, (8,0)=8,(8,1)=1 -> Restore(UnDelete):(8,1)=1
+2026-02-03 17:56:25,100 | 420 remove_numbers_2 | DEBUG - 2-3: (0,5)=8,(2,5)=1, (0,6)=1,(2,6)=8 -> Restore(UnDelete):(2,6)=8
+2026-02-03 17:56:25,100 | 405 remove_numbers_2 | DEBUG - 2-1: (1,0)=1,(2,0)=6, (1,5)=6,(2,5)=1 -> Restore(UnDelete):(2,5)=1
+2026-02-03 17:56:25,100 | 405 remove_numbers_2 | DEBUG - 2-1: (4,1)=9,(5,1)=5, (4,6)=5,(5,6)=9 -> Restore(UnDelete):(5,6)=9
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 0 2 0 | 4 0 0 | 0 0 3 
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 0 0 0 | 0 9 0 | 7 0 5 
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 0 0 4 | 0 3 1 | 8 0 0 
+2026-02-03 17:56:25,100 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 0 0 0 | 7 5 9 | 6 0 0 
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 7 0 6 | 1 0 2 | 0 3 0 
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 0 0 0 | 3 6 4 | 9 0 7 
+2026-02-03 17:56:25,100 | 219 print_sudoku | DEBUG - ------+------+------
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 3 0 7 | 9 0 0 | 4 0 1 
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 0 0 5 | 8 0 0 | 0 7 0 
+2026-02-03 17:56:25,100 | 230 print_sudoku | DEBUG - 0 1 2 | 6 0 0 | 0 0 9 
+2026-02-03 17:56:26,668 | 850 main | DEBUG - MouseButtonDown (row=8,col=1)
+2026-02-03 17:56:29,700 | 850 main | DEBUG - MouseButtonDown (row=0,col=6)
+2026-02-03 17:56:30,053 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 17:56:30,053 | 935 main | DEBUG - Correct !!! (1 = 4 Left)
+2026-02-03 17:56:32,197 | 850 main | DEBUG - MouseButtonDown (row=7,col=4)
+2026-02-03 17:56:32,412 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 17:56:32,412 | 935 main | DEBUG - Correct !!! (1 = 3 Left)
+2026-02-03 17:56:35,460 | 850 main | DEBUG - MouseButtonDown (row=0,col=1)
+2026-02-03 17:56:39,437 | 850 main | DEBUG - MouseButtonDown (row=6,col=4)
+2026-02-03 17:56:39,996 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 17:56:39,996 | 935 main | DEBUG - Correct !!! (2 = 5 Left)
+2026-02-03 17:56:43,077 | 850 main | DEBUG - MouseButtonDown (row=7,col=6)
+2026-02-03 17:56:43,244 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 17:56:43,244 | 935 main | DEBUG - Correct !!! (2 = 4 Left)
+2026-02-03 17:56:45,804 | 850 main | DEBUG - MouseButtonDown (row=6,col=0)
+2026-02-03 17:56:50,500 | 850 main | DEBUG - MouseButtonDown (row=8,col=6)
+2026-02-03 17:56:51,092 | 905 main | DEBUG - select_cell and Key Down (event.key=51)
+2026-02-03 17:56:51,092 | 935 main | DEBUG - Correct !!! (3 = 3 Left)
+2026-02-03 17:56:52,181 | 850 main | DEBUG - MouseButtonDown (row=7,col=5)
+2026-02-03 17:56:52,388 | 905 main | DEBUG - select_cell and Key Down (event.key=51)
+2026-02-03 17:56:52,388 | 935 main | DEBUG - Correct !!! (3 = 2 Left)
+2026-02-03 17:56:54,100 | 850 main | DEBUG - MouseButtonDown (row=0,col=3)
+2026-02-03 17:56:55,388 | 850 main | DEBUG - MouseButtonDown (row=1,col=7)
+2026-02-03 17:56:56,068 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 17:56:56,068 | 935 main | DEBUG - Correct !!! (4 = 4 Left)
+2026-02-03 17:56:57,717 | 850 main | DEBUG - MouseButtonDown (row=8,col=4)
+2026-02-03 17:56:57,956 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 17:56:57,956 | 935 main | DEBUG - Correct !!! (4 = 3 Left)
+2026-02-03 17:57:01,852 | 850 main | DEBUG - MouseButtonDown (row=7,col=2)
+2026-02-03 17:57:04,229 | 850 main | DEBUG - MouseButtonDown (row=2,col=3)
+2026-02-03 17:57:05,076 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 17:57:05,076 | 935 main | DEBUG - Correct !!! (5 = 5 Left)
+2026-02-03 17:57:06,893 | 850 main | DEBUG - MouseButtonDown (row=0,col=0)
+2026-02-03 17:57:07,148 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 17:57:07,148 | 935 main | DEBUG - Correct !!! (5 = 4 Left)
+2026-02-03 17:57:10,924 | 850 main | DEBUG - MouseButtonDown (row=4,col=6)
+2026-02-03 17:57:11,700 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 17:57:11,700 | 935 main | DEBUG - Correct !!! (5 = 3 Left)
+2026-02-03 17:57:14,852 | 850 main | DEBUG - MouseButtonDown (row=5,col=1)
+2026-02-03 17:57:15,476 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 17:57:15,476 | 935 main | DEBUG - Correct !!! (5 = 2 Left)
+2026-02-03 17:57:17,388 | 850 main | DEBUG - MouseButtonDown (row=8,col=3)
+2026-02-03 17:57:25,277 | 850 main | DEBUG - MouseButtonDown (row=7,col=7)
+2026-02-03 17:57:26,485 | 850 main | DEBUG - MouseButtonDown (row=8,col=5)
+2026-02-03 17:57:27,316 | 905 main | DEBUG - select_cell and Key Down (event.key=55)
+2026-02-03 17:57:27,316 | 935 main | DEBUG - Correct !!! (7 = 2 Left)
+2026-02-03 17:57:28,965 | 850 main | DEBUG - MouseButtonDown (row=0,col=4)
+2026-02-03 17:57:29,188 | 905 main | DEBUG - select_cell and Key Down (event.key=55)
+2026-02-03 17:57:29,188 | 935 main | DEBUG - Correct !!! (7 = 1 Left)
+2026-02-03 17:57:30,308 | 850 main | DEBUG - MouseButtonDown (row=2,col=1)
+2026-02-03 17:57:30,532 | 905 main | DEBUG - select_cell and Key Down (event.key=55)
+2026-02-03 17:57:30,532 | 935 main | DEBUG - Correct !!! (7 = 0 Left)
+2026-02-03 17:57:31,572 | 850 main | DEBUG - MouseButtonDown (row=7,col=3)
+2026-02-03 17:57:32,924 | 850 main | DEBUG - MouseButtonDown (row=4,col=4)
+2026-02-03 17:57:33,692 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 17:57:33,692 | 935 main | DEBUG - Correct !!! (8 = 6 Left)
+2026-02-03 17:57:37,468 | 850 main | DEBUG - MouseButtonDown (row=3,col=8)
+2026-02-03 17:57:38,156 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 17:57:38,156 | 935 main | DEBUG - Correct !!! (8 = 5 Left)
+2026-02-03 17:57:40,892 | 850 main | DEBUG - MouseButtonDown (row=8,col=8)
+2026-02-03 17:57:43,324 | 850 main | DEBUG - MouseButtonDown (row=4,col=1)
+2026-02-03 17:57:43,892 | 905 main | DEBUG - select_cell and Key Down (event.key=57)
+2026-02-03 17:57:43,892 | 935 main | DEBUG - Correct !!! (9 = 3 Left)
+2026-02-03 17:57:45,244 | 850 main | DEBUG - MouseButtonDown (row=7,col=0)
+2026-02-03 17:57:45,396 | 905 main | DEBUG - select_cell and Key Down (event.key=57)
+2026-02-03 17:57:45,396 | 935 main | DEBUG - Correct !!! (9 = 2 Left)
+2026-02-03 17:57:46,573 | 850 main | DEBUG - MouseButtonDown (row=0,col=2)
+2026-02-03 17:57:46,820 | 905 main | DEBUG - select_cell and Key Down (event.key=57)
+2026-02-03 17:57:46,820 | 935 main | DEBUG - Correct !!! (9 = 1 Left)
+2026-02-03 17:57:47,956 | 850 main | DEBUG - MouseButtonDown (row=2,col=7)
+2026-02-03 17:57:48,156 | 905 main | DEBUG - select_cell and Key Down (event.key=57)
+2026-02-03 17:57:48,156 | 935 main | DEBUG - Correct !!! (9 = 0 Left)
+2026-02-03 17:57:49,549 | 850 main | DEBUG - MouseButtonDown (row=0,col=6)
+2026-02-03 17:57:56,788 | 850 main | DEBUG - MouseButtonDown (row=4,col=5)
+2026-02-03 17:57:58,276 | 850 main | DEBUG - MouseButtonDown (row=1,col=3)
+2026-02-03 17:57:59,476 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 17:57:59,476 | 935 main | DEBUG - Correct !!! (2 = 3 Left)
+2026-02-03 17:58:00,836 | 850 main | DEBUG - MouseButtonDown (row=2,col=8)
+2026-02-03 17:58:01,036 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 17:58:01,036 | 935 main | DEBUG - Correct !!! (2 = 2 Left)
+2026-02-03 17:58:03,740 | 850 main | DEBUG - MouseButtonDown (row=4,col=7)
+2026-02-03 17:58:07,996 | 850 main | DEBUG - MouseButtonDown (row=2,col=2)
+2026-02-03 17:58:10,916 | 850 main | DEBUG - MouseButtonDown (row=4,col=8)
+2026-02-03 17:58:11,460 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 17:58:11,460 | 935 main | DEBUG - Correct !!! (4 = 2 Left)
+2026-02-03 17:58:13,748 | 850 main | DEBUG - MouseButtonDown (row=7,col=1)
+2026-02-03 17:58:13,932 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 17:58:13,932 | 935 main | DEBUG - Correct !!! (4 = 1 Left)
+2026-02-03 17:58:15,420 | 850 main | DEBUG - MouseButtonDown (row=3,col=0)
+2026-02-03 17:58:15,612 | 905 main | DEBUG - select_cell and Key Down (event.key=52)
+2026-02-03 17:58:15,612 | 935 main | DEBUG - Correct !!! (4 = 0 Left)
+2026-02-03 17:58:17,252 | 850 main | DEBUG - MouseButtonDown (row=4,col=6)
+2026-02-03 17:58:19,572 | 850 main | DEBUG - MouseButtonDown (row=6,col=5)
+2026-02-03 17:58:20,220 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 17:58:20,220 | 935 main | DEBUG - Correct !!! (5 = 1 Left)
+2026-02-03 17:58:21,900 | 850 main | DEBUG - MouseButtonDown (row=8,col=7)
+2026-02-03 17:58:22,159 | 905 main | DEBUG - select_cell and Key Down (event.key=53)
+2026-02-03 17:58:22,159 | 935 main | DEBUG - Correct !!! (5 = 0 Left)
+2026-02-03 17:58:23,556 | 850 main | DEBUG - MouseButtonDown (row=8,col=3)
+2026-02-03 17:58:24,573 | 850 main | DEBUG - MouseButtonDown (row=6,col=1)
+2026-02-03 17:58:25,188 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 17:58:25,188 | 935 main | DEBUG - Correct !!! (6 = 4 Left)
+2026-02-03 17:58:28,053 | 850 main | DEBUG - MouseButtonDown (row=0,col=7)
+2026-02-03 17:58:28,236 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 17:58:28,236 | 935 main | DEBUG - Correct !!! (6 = 3 Left)
+2026-02-03 17:58:29,436 | 850 main | DEBUG - MouseButtonDown (row=1,col=5)
+2026-02-03 17:58:29,556 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 17:58:29,556 | 935 main | DEBUG - Correct !!! (6 = 2 Left)
+2026-02-03 17:58:30,636 | 850 main | DEBUG - MouseButtonDown (row=2,col=0)
+2026-02-03 17:58:30,836 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 17:58:30,836 | 935 main | DEBUG - Correct !!! (6 = 1 Left)
+2026-02-03 17:58:32,860 | 850 main | DEBUG - MouseButtonDown (row=7,col=8)
+2026-02-03 17:58:32,996 | 905 main | DEBUG - select_cell and Key Down (event.key=54)
+2026-02-03 17:58:32,996 | 935 main | DEBUG - Correct !!! (6 = 0 Left)
+2026-02-03 17:58:35,588 | 850 main | DEBUG - MouseButtonDown (row=8,col=5)
+2026-02-03 17:58:37,764 | 850 main | DEBUG - MouseButtonDown (row=6,col=7)
+2026-02-03 17:58:38,636 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 17:58:38,636 | 935 main | DEBUG - Correct !!! (8 = 4 Left)
+2026-02-03 17:58:39,924 | 850 main | DEBUG - MouseButtonDown (row=8,col=0)
+2026-02-03 17:58:40,164 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 17:58:40,164 | 935 main | DEBUG - Correct !!! (8 = 3 Left)
+2026-02-03 17:58:41,556 | 850 main | DEBUG - MouseButtonDown (row=5,col=2)
+2026-02-03 17:58:41,764 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 17:58:41,764 | 935 main | DEBUG - Correct !!! (8 = 2 Left)
+2026-02-03 17:58:42,908 | 850 main | DEBUG - MouseButtonDown (row=1,col=1)
+2026-02-03 17:58:43,060 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 17:58:43,060 | 935 main | DEBUG - Correct !!! (8 = 1 Left)
+2026-02-03 17:58:44,092 | 850 main | DEBUG - MouseButtonDown (row=0,col=5)
+2026-02-03 17:58:44,244 | 905 main | DEBUG - select_cell and Key Down (event.key=56)
+2026-02-03 17:58:44,244 | 935 main | DEBUG - Correct !!! (8 = 0 Left)
+2026-02-03 17:58:45,169 | 850 main | DEBUG - MouseButtonDown (row=1,col=4)
+2026-02-03 17:58:47,764 | 850 main | DEBUG - MouseButtonDown (row=7,col=4)
+2026-02-03 17:58:51,940 | 850 main | DEBUG - MouseButtonDown (row=8,col=2)
+2026-02-03 17:58:53,453 | 850 main | DEBUG - MouseButtonDown (row=5,col=0)
+2026-02-03 17:58:54,260 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 17:58:54,260 | 935 main | DEBUG - Correct !!! (2 = 1 Left)
+2026-02-03 17:58:55,436 | 850 main | DEBUG - MouseButtonDown (row=3,col=7)
+2026-02-03 17:58:55,620 | 905 main | DEBUG - select_cell and Key Down (event.key=50)
+2026-02-03 17:58:55,620 | 935 main | DEBUG - Correct !!! (2 = 0 Left)
+2026-02-03 17:58:56,652 | 850 main | DEBUG - MouseButtonDown (row=4,col=7)
+2026-02-03 17:58:59,692 | 850 main | DEBUG - MouseButtonDown (row=1,col=2)
+2026-02-03 17:59:00,244 | 905 main | DEBUG - select_cell and Key Down (event.key=51)
+2026-02-03 17:59:00,244 | 935 main | DEBUG - Correct !!! (3 = 1 Left)
+2026-02-03 17:59:00,956 | 850 main | DEBUG - MouseButtonDown (row=3,col=1)
+2026-02-03 17:59:01,212 | 905 main | DEBUG - select_cell and Key Down (event.key=51)
+2026-02-03 17:59:01,212 | 935 main | DEBUG - Correct !!! (3 = 0 Left)
+2026-02-03 17:59:02,860 | 850 main | DEBUG - MouseButtonDown (row=3,col=0)
+2026-02-03 17:59:05,652 | 850 main | DEBUG - MouseButtonDown (row=5,col=1)
+2026-02-03 17:59:07,796 | 850 main | DEBUG - MouseButtonDown (row=4,col=2)
+2026-02-03 17:59:09,372 | 850 main | DEBUG - MouseButtonDown (row=4,col=0)
+2026-02-03 17:59:10,836 | 850 main | DEBUG - MouseButtonDown (row=3,col=2)
+2026-02-03 17:59:11,820 | 850 main | DEBUG - MouseButtonDown (row=5,col=2)
+2026-02-03 17:59:14,605 | 850 main | DEBUG - MouseButtonDown (row=4,col=1)
+2026-02-03 17:59:15,773 | 850 main | DEBUG - MouseButtonDown (row=3,col=2)
+2026-02-03 17:59:16,636 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 17:59:16,636 | 935 main | DEBUG - Correct !!! (1 = 2 Left)
+2026-02-03 17:59:17,996 | 850 main | DEBUG - MouseButtonDown (row=1,col=0)
+2026-02-03 17:59:18,212 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 17:59:18,212 | 935 main | DEBUG - Correct !!! (1 = 1 Left)
+2026-02-03 17:59:19,252 | 850 main | DEBUG - MouseButtonDown (row=5,col=7)
+2026-02-03 17:59:19,484 | 905 main | DEBUG - select_cell and Key Down (event.key=49)
+2026-02-03 17:59:19,484 | 935 main | DEBUG - Correct !!! (1 = 0 Left)
+2026-02-03 17:59:21,656 | 560 draw_ranking | INFO - Game Complete !!! csv file write ['2026-02-03 17:59:21', 3, 174, 'S']
+2026-02-03 17:59:21,739 | 630 draw_ranking | INFO - No Rank in Top 10
+2026-02-03 17:59:22,580 | 648 draw_ranking | INFO - G-sudoku_v1.52.py logging End
